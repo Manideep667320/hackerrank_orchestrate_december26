@@ -1,0 +1,174 @@
+{
+  "case_id": "case_161",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-26",
+  "objective": "cost_per_outcome",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 3,
+    "deliveries": 4,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 9,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 5,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 3,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_161",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 203,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 10.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_208"
+        },
+        "spend_usd": 638.85,
+        "qualifying_outcomes": 65,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_209"
+        },
+        "spend_usd": 543.0,
+        "qualifying_outcomes": 145,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "element": "primary copy",
+        "reference": "Check available Air Monarch IV sizes before ordering.\nA trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "proposed_change": "Incorporate explicit size-availability guidance or inventory checking prompts directly into the messaging while tightening fit/sizing clarity to reduce returns.",
+        "reason": "Ad_173 achieved superior efficiency (CPA $3.15 vs $9.83) but failed the secondary limit with a 10.13% return rate (exceeding the 10.0% ceiling), whereas ad_92 met the return threshold (9.35%) but had a higher CPA.",
+        "source_id": "ad_173"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_161",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The incumbent retains the original first sentence."
+        ],
+        "held_fixed": [
+          "Design controls and observed settings: offer and CTA, same media and original body copy, same market, channel and delivery dates, mutually exclusive assignment roster and matched audit window."
+        ],
+        "finding": "arm_01 (ad_92; spend $639, 65 outcomes, CPA $9.83, eligible_air_monarch_iv_return_rate 9.35% [passed]); arm_02 (ad_173; spend $639, 203 outcomes, CPA $3.15, eligible_air_monarch_iv_return_rate 10.13% [missed limit])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Incumbent sizing message and original body copy (ad_92)",
+          "B: Proposed sizing reminder prefix combined with low-CPA messaging (ad_173 variant)"
+        ],
+        "varied": [
+          "primary copy prefix regarding size checks before ordering"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "market"
+        ],
+        "decision_rule": "Scale variant B if CPA remains below control levels and eligible_air_monarch_iv_return_rate remains <= 10.0%; otherwise maintain control.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_161",
+        "detail": "Budget $125, objective cost_per_outcome, limit eligible_air_monarch_iv_return_rate <= 10.0%, as_of 2026-09-26."
+      },
+      {
+        "source_id": "scope_208",
+        "detail": "Eligible scope funded for ad_92 (cap $125.0)."
+      },
+      {
+        "source_id": "ab-test_161",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_173",
+        "detail": "Creative evidence for ad_173."
+      }
+    ],
+    "rationale": "Ad_92 is funded with $125.00 because it is the only eligible placement meeting both the cost-per-outcome objective and the secondary return limit of <= 10.0% (achieving 9.35%). Ad_173 was excluded from going live despite its superior CPA ($3.15 vs $9.83) because its 10.13% return rate violates the secondary limit. The completed comparison supports the sales-driving effectiveness of the proposed size message in ad_173, and a follow-up creative tweak is proposed to curb its return risk below 10.0% before future scaling."
+  }
+}

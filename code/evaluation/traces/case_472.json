@@ -1,0 +1,132 @@
+{
+  "case_id": "case_472",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "objective": "net_value",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_472",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "allocation_usd": 62
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 28.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "net_value",
+          "value": 2982.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_949"
+        },
+        "spend_usd": 553.6,
+        "qualifying_outcomes": 184,
+        "primary": {
+          "name": "net_value",
+          "value": 4230.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_950"
+        },
+        "spend_usd": 588.16,
+        "qualifying_outcomes": 112,
+        "primary": {
+          "name": "net_value",
+          "value": 2323.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_472",
+        "detail": "Budget $125, objective net_value, limit late_gift_delivery_rate <= 8.0%, as_of 2026-12-17."
+      },
+      {
+        "source_id": "scope_949",
+        "detail": "Eligible scope funded for ad_51 (cap $62.0)."
+      },
+      {
+        "source_id": "scope_950",
+        "detail": "Eligible scope funded for ad_51 (cap $35.0)."
+      }
+    ],
+    "rationale": "Based on the deterministic allocations, ad_51 is funded with $62 in scope_949 (Northeast region) and $35 in scope_950 (Midwest region), fully utilizing the available room where delivery-level results support it and meeting the late gift delivery rate limit of <= 8.0%. Alternative ad_50 is excluded because ad_51 demonstrates superior net value and outcomes across the approved markets. The remaining unallocated budget of $28.0 cannot support a new test within the given constraints, and no creative edits or A/B tests were requested by the user."
+  }
+}

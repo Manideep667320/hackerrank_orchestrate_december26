@@ -1,0 +1,181 @@
+{
+  "case_id": "case_379",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-08",
+  "objective": "cost_per_outcome",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 6
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_379",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_137",
+        "scope": {
+          "scope_id": "scope_1269"
+        },
+        "spend_usd": 360.92,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_206",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_207",
+        "scope": {
+          "scope_id": "scope_1268"
+        },
+        "spend_usd": 473.16,
+        "qualifying_outcomes": 86,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 8.7,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_207",
+        "element": "CTA and opening hook",
+        "reference": "00:00-00:23: The man speaks while seated at his desk, with alternating camera angles showing him closer and further away. cta=\"Sign Up\"",
+        "proposed_change": "Test updating the CTA from \"Sign Up\" to \"Open the starter exercise\" while keeping the winning media asset and visual presentation of ad_207.",
+        "reason": "Ad_207 achieved a better CPA ($5.50 vs $6.31) and lower test failure rate (8.7% vs 8.96%) than ad_206, but ad_206 used a more specific action-oriented CTA (\"Open the starter exercise\") which resonated well in early engagement segments. Combining ad_207's winning video asset with ad_206's explicit starter exercise CTA isolates the CTA impact.",
+        "source_id": "ad_207"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_379",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_206; spend $473, 75 outcomes, CPA $6.31, first_exercise_test_failure_rate 8.96% [passed]); arm_02 (ad_207; spend $473, 86 outcomes, CPA $5.50, first_exercise_test_failure_rate 8.70% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_207 with current CTA \"Sign Up\" and media/cursor/demo-first-review-1533986461599660.mp4",
+          "B: ad_207 variant with CTA \"Open the starter exercise\" and media/cursor/demo-first-review-1533986461599660.mp4"
+        ],
+        "varied": [
+          "CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "destination",
+          "media asset"
+        ],
+        "decision_rule": "Switch to variant B if it lowers cost_per_outcome below $5.50 while keeping first_exercise_test_failure_rate <= 12.0%.",
+        "estimated_cost_usd": 125,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_379",
+        "detail": "Budget $125, objective cost_per_outcome, limit first_exercise_test_failure_rate <= 12.0%, as_of 2026-10-08."
+      },
+      {
+        "source_id": "scope_1268",
+        "detail": "Eligible scope funded for ad_207 (cap $125.0)."
+      },
+      {
+        "source_id": "ab-test_379",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "video-segment_601",
+        "detail": "Creative evidence for ad_207 (00:00–00:02)."
+      },
+      {
+        "source_id": "ad_207",
+        "detail": "Creative evidence for ad_207."
+      }
+    ],
+    "rationale": "The Northeast Cursor account has $125.0 allocated to ad_207, which won the completed A/B test (ab-test_379) with a superior CPA of $5.50 and a first exercise test failure rate of 8.7%, successfully meeting the secondary limit of <= 12.0%. Ad_137 was excluded due to operating on the West Coast, and ad_206 was outperformed by ad_207. Because ad_207 uses the \"Sign Up\" CTA while ad_206 used \"Open the starter exercise\", we propose a follow-up A/B test on rollout-ready creative keeping everything else fixed to test the impact of a more descriptive CTA."
+  }
+}

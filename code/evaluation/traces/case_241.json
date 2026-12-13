@@ -1,0 +1,164 @@
+{
+  "case_id": "case_241",
+  "campaign_id": "campaign_05",
+  "as_of": "2026-02-20",
+  "objective": "cost_per_outcome",
+  "budget_usd": 140.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_241",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_210",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 225,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.48,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_211",
+        "scope": {
+          "scope_id": "scope_1186"
+        },
+        "spend_usd": 558.46,
+        "qualifying_outcomes": 201,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_26",
+        "scope": {
+          "scope_id": "scope_1187"
+        },
+        "spend_usd": 602.98,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_241",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. The destination was chosen for the edition in the delivered asset."
+        ],
+        "finding": "arm_01 (ad_211; spend $558, 201 outcomes, CPA $2.78, failed_guide_delivery_rate 5.56% [passed]); arm_02 (ad_210; spend $558, 225 outcomes, CPA $2.48, failed_guide_delivery_rate 5.88% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_210 featuring the digital book titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default' with headline 'A faster way to tame API sprawl.'",
+          "Variant: A new creative testing a refined financial services industry callout or sub-headline while keeping the exact same book asset and CTA."
+        ],
+        "varied": [
+          "Industry-specific sub-headline or angle"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination"
+        ],
+        "decision_rule": "Switch to the variant if it achieves a lower cost per outcome while maintaining a failed guide delivery rate <= 8.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_241",
+        "detail": "Budget $140, objective cost_per_outcome, limit failed_guide_delivery_rate <= 8.0%, as_of 2026-02-20."
+      },
+      {
+        "source_id": "scope_1186",
+        "detail": "Eligible scope funded for ad_210 (cap $140.0)."
+      },
+      {
+        "source_id": "ab-test_241",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      }
+    ],
+    "rationale": "Ad variant ad_210 is funded today with $140.00 because it successfully completed the prior A/B test (arm_02) with a superior cost per outcome of $2.48 and a compliant failed guide delivery rate of 5.88%, meeting all primary and secondary criteria. Alternative ad_211 was excluded due to its higher cost per outcome of $2.78, and regional placement ad_26 was excluded for targeting Canada instead of the requested United States audience. Unallocated budget is $0.00, and a follow-up A/B test is proposed on the rollout-ready creative ad_210 to continuously optimize performance."
+  }
+}

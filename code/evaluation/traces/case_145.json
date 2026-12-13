@@ -1,0 +1,109 @@
+{
+  "case_id": "case_145",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "objective": "net_value",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_145",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 612,
+        "primary": {
+          "name": "net_value",
+          "value": -2704.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_390"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 476,
+        "primary": {
+          "name": "net_value",
+          "value": -2432.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_389"
+        },
+        "spend_usd": 1480.87,
+        "qualifying_outcomes": 289,
+        "primary": {
+          "name": "net_value",
+          "value": -2058.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_145",
+        "detail": "Budget $125, objective net_value, limit eligible_air_monarch_iv_return_rate <= 10.0%, as_of 2026-09-25."
+      }
+    ],
+    "rationale": "Ad 92 and Ad 93 at scope 389 are eligible for the California media block as both meet the secondary return rate limit of <= 10.0%. However, projecting whole qualifying outcomes for a 125.0 USD budget results in 0 outcomes for both ads based on historical efficiency. Because neither option offers positive net value, the budget of 125.0 USD remains unallocated."
+  }
+}

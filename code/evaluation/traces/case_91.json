@@ -1,0 +1,169 @@
+{
+  "case_id": "case_91",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "objective": "cost_per_outcome",
+  "budget_usd": 174.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_91",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "allocation_usd": 83
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "allocation_usd": 64
+      }
+    ],
+    "unallocated_budget_usd": 27.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.43,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_313"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 14.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_314"
+        },
+        "spend_usd": 109.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "primary copy",
+        "reference": "Schedule a test post",
+        "proposed_change": "Introduce a text-only prompt variant for the workspace test to encourage first-time workspaces to publish to both channels.",
+        "reason": "Fanout requests first-time workspaces to publish to both channels, and a text-only A/B test for the workspace prompt requires a clear single-element modification.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Schedule a test post\nOpen on the calendar",
+          "B: Text-only prompt variant targeting two-channel first-time workspace publication"
+        ],
+        "varied": [
+          "workspace prompt primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "other fixed elements"
+        ],
+        "decision_rule": "Switch to variant B if it achieves a lower cost per outcome while maintaining a two_channel_publication_failure_rate <= 12.0%, supported by at least $24 of media per arm.",
+        "estimated_cost_usd": 27,
+        "available_for_test_usd": 27,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_91",
+        "detail": "Budget $174, objective cost_per_outcome, limit two_channel_publication_failure_rate <= 12.0%, as_of 2026-04-07."
+      },
+      {
+        "source_id": "scope_313",
+        "detail": "Eligible scope funded for ad_58 (cap $83.0)."
+      },
+      {
+        "source_id": "scope_314",
+        "detail": "Eligible scope funded for ad_61 (cap $64.0)."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "Approved rollout placements for ad_58 in US Eastern ($83) and ad_61 in US Pacific ($64) are funded up to their applicable caps based on meeting the secondary limit of two_channel_publication_failure_rate <= 12.0%. Ad_61 in US Eastern was excluded due to failing the limit with a 14.75% failure rate. The remaining unallocated balance of $27.0 is below the $48 required to run a two-arm test with at least $24 of media per arm, meaning the budget does not fully support the requested test slot despite fitting the decision deadline."
+  }
+}

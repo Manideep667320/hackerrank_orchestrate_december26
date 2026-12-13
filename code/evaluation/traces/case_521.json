@@ -1,0 +1,121 @@
+{
+  "case_id": "case_521",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "objective": "cost_per_outcome",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_521",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_599"
+        },
+        "spend_usd": 605.15,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_598"
+        },
+        "spend_usd": 484.15,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_521",
+        "detail": "Budget $155, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-26."
+      },
+      {
+        "source_id": "scope_598",
+        "detail": "Eligible scope funded for ad_75 (cap $155.0)."
+      }
+    ],
+    "rationale": "Ad 75 earns the next $155 at scope_598 because it delivers the lowest cost per outcome of $4.40 while strictly meeting the dealer no-show rate cap of 18.0%. Ad 76 at scope_598 is excluded due to a higher cost per outcome of $5.70, and scope_599 is ineligible for this campaign allocation. Since the question focuses strictly on budget allocation rather than creative optimization or experimentation, no creative recommendations or proposed comparisons are generated."
+  }
+}

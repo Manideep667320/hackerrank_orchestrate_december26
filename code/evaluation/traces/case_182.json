@@ -1,0 +1,155 @@
+{
+  "case_id": "case_182",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-13",
+  "objective": "cost_per_outcome",
+  "budget_usd": 196.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_182",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "allocation_usd": 60
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_308"
+        },
+        "allocation_usd": 73
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 25,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_307"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 23.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_308"
+        },
+        "spend_usd": 102.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 18.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_54 (concrete cost-ownership example referencing tracing AI spend to people and projects)",
+          "Arm B: ad_55 (general provider and model visibility overview)"
+        ],
+        "varied": [
+          "creative copy and visual focus (concrete cost-ownership example vs general visibility)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "region"
+        ],
+        "decision_rule": "Switch to the variant yielding the lower cost per qualified demo outcome while maintaining a qualified demo no-show rate <= 20.0%, provided each arm receives at least $24 of media plus the one-time $12 setup fee ($36 total per arm).",
+        "estimated_cost_usd": 84,
+        "available_for_test_usd": 63,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_182",
+        "detail": "Budget $196, objective cost_per_outcome, limit qualified_demo_no_show_rate <= 20.0%, as_of 2026-01-13."
+      },
+      {
+        "source_id": "scope_307",
+        "detail": "Eligible scope funded for ad_54 (cap $60.0)."
+      },
+      {
+        "source_id": "scope_308",
+        "detail": "Eligible scope funded for ad_55 (cap $73.0)."
+      }
+    ],
+    "rationale": "We funded the approved rollout placements in Northeast (ad_54 up to its $60.0 cap) and West Coast (ad_55 up to its $73.0 cap) utilizing mature evidence, while ad_55 in Northeast was excluded because its qualified demo no-show rate of 23.33% breached the secondary limit of <= 20.0%. The remaining unallocated budget of $63.0 is insufficient to cover the required $84.0 total cost for the two-arm Northeast test slot (requiring $24 media per arm plus a $12 setup fee each), meaning the budget does not support testing at this time. However, the decision deadline of 2026-01-17 allows adequate time for future review once additional funds are secured."
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "case_id": "case_242",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-16",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_242",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_1188"
+        },
+        "spend_usd": 567.63,
+        "qualifying_outcomes": 133,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_99",
+        "scope": {
+          "scope_id": "scope_1189"
+        },
+        "spend_usd": 691.32,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "element": "primary copy",
+        "reference": "Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "proposed_change": "Update copy to explicitly feature early-access drop wording and visual cues earlier in the user journey.",
+        "reason": "Placement approval requires the shipped creative to use early-access drop wording and visual to align with the first paid app order requirement after an ad-attributed new install.",
+        "source_id": "ad_97"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_242",
+        "detail": "Budget $130, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-10-16."
+      },
+      {
+        "source_id": "scope_1188",
+        "detail": "Eligible scope funded for ad_97 (cap $130.0)."
+      },
+      {
+        "source_id": "ad_97",
+        "detail": "Creative evidence for ad_97."
+      }
+    ],
+    "rationale": "Under case_242, ad_97 is funded with the deterministic allocation of $130.00 under scope_1188 as it meets the secondary limit with a seven_day_uninstall_rate of 7.41% (which is <= 10.0%). Ad_98 is an eligible alternative under the same scope, but ad_97 is funded per the fixed allocation mapping. Ad_99 is excluded because it belongs to an ineligible scope (scope_1189 in Texas). Creative recommendations are provided to update ad_97's copy and visual elements to incorporate early-access drop wording for placement approval."
+  }
+}

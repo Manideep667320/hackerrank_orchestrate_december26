@@ -1,0 +1,174 @@
+{
+  "case_id": "case_78",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-25",
+  "objective": "cost_per_outcome",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_78",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_173",
+        "scope": {
+          "scope_id": "scope_1105"
+        },
+        "spend_usd": 546.98,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.64,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_218",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 181,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_219",
+        "scope": {
+          "scope_id": "scope_1104"
+        },
+        "spend_usd": 518.14,
+        "qualifying_outcomes": 205,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "new creative",
+        "reference": "media/nike/air-monarch-on-and-off-field-1362780035846833.jpg",
+        "proposed_change": "Test a variant of the winning ad_219 asset featuring a lifestyle action angle or alternate colorway while preserving the approved white Nike Air Monarch sneaker with navy blue accents product shot presentation.",
+        "reason": "ad_219 successfully completed testing with a lower CPA ($2.53 vs $2.86) and met the secondary return rate limit (7.02%), making its visual asset ideal for rollout and iterative testing.",
+        "source_id": "ad_219"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_78",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_218; spend $518, 181 outcomes, CPA $2.86, eligible_air_monarch_iv_return_rate 7.14% [passed]); arm_02 (ad_219; spend $518, 205 outcomes, CPA $2.53, eligible_air_monarch_iv_return_rate 7.02% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_219 with standard copy 'See available sizes for the Nike Air Monarch IV before ordering.'",
+          "B: ad_219 with secondary copy variation targeting specific everyday walking use cases"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination"
+        ],
+        "decision_rule": "Scale the arm that achieves a lower cost per qualifying outcome while maintaining an eligible Air Monarch IV return rate <= 10.0%.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_78",
+        "detail": "Budget $125, objective cost_per_outcome, limit eligible_air_monarch_iv_return_rate <= 10.0%, as_of 2026-09-25."
+      },
+      {
+        "source_id": "scope_1104",
+        "detail": "Eligible scope funded for ad_219 (cap $125.0)."
+      },
+      {
+        "source_id": "ab-test_78",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_219",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "California placement ad_219 is funded with $125.00 because it successfully won the completed A/B test (arm_02) with a superior CPA of $2.53 and an eligible return rate of 7.02%, meeting the secondary limit. Alternative ad_218 was excluded due to higher CPA ($2.86), and ad_173 was excluded because it is in New York and marked ineligible. With unallocated budget at $0.0, the current winning configuration goes live today with ad_219."
+  }
+}

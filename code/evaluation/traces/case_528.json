@@ -1,0 +1,154 @@
+{
+  "case_id": "case_528",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-17",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_528",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.31,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_211"
+        },
+        "spend_usd": 486.92,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.8,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 9.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_212"
+        },
+        "spend_usd": 413.91,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 8.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_174",
+        "element": "primary copy",
+        "reference": "Check the PUMA app for products you can order during the drop.\nLooking for early-access drops? Check what’s available in the PUMA app before placing your first order.",
+        "proposed_change": "The team can and should apply the proposed creative edit (adding the opening line 'Check the PUMA app for products you can order during the drop.' to the existing ad copy) in Colorado before the next flight.",
+        "reason": "The completed A/B test (ab-test_528) demonstrates that Arm B (ad_174 with the added opening line) significantly outperformed the control (ad_97), achieving a lower CPA ($3.31 vs $5.80) and 147 qualifying outcomes while successfully maintaining the secondary limit with an 8.85% seven-day uninstall rate.",
+        "source_id": "ad_174"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_528",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the PUMA control in Colorado. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Looking for early-access drops? Check what’s available in the PUMA app before placing your first order.” The button reads “Install Now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The PUMA control ran on Instagram feed in Colorado on 2026-09-04."
+        ],
+        "finding": "arm_01 (ad_97; spend $487, 84 outcomes, CPA $5.80, seven_day_uninstall_rate 9.47% [passed]); arm_02 (ad_174; spend $487, 147 outcomes, CPA $3.31, seven_day_uninstall_rate 8.85% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_528",
+        "detail": "Budget $130, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-10-17."
+      },
+      {
+        "source_id": "scope_211",
+        "detail": "Eligible scope funded for ad_174 (cap $130.0)."
+      },
+      {
+        "source_id": "ab-test_528",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_174",
+        "detail": "Creative evidence for ad_174."
+      }
+    ],
+    "rationale": "The team can definitively apply the proposed creative edit in Colorado before the next flight because the completed A/B test (ab-test_528) proves that ad_174 outperforms the control ad_97 with a superior CPA of $3.31 and a compliant 8.85% seven-day uninstall rate. Ad_98 was excluded from this regional decision because it is targeted to Texas rather than Colorado. With 130.0 USD fully allocated to ad_174 under scope_211 and zero unallocated budget remaining, no further testing is required before rolling out the validated creative variant."
+  }
+}

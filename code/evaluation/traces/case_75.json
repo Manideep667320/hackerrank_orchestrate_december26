@@ -1,0 +1,121 @@
+{
+  "case_id": "case_75",
+  "campaign_id": "campaign_12",
+  "as_of": "2026-01-15",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_75",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_161",
+        "scope": {
+          "scope_id": "scope_1103"
+        },
+        "spend_usd": 543.25,
+        "qualifying_outcomes": 70,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_54",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 17.74,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_55",
+        "scope": {
+          "scope_id": "scope_1102"
+        },
+        "spend_usd": 503.2,
+        "qualifying_outcomes": 40,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.58,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "qualified_demo_no_show_rate",
+          "value": 16.98,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 20.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_75",
+        "detail": "Budget $130, objective cost_per_outcome, limit qualified_demo_no_show_rate <= 20.0%, as_of 2026-01-15."
+      },
+      {
+        "source_id": "scope_1102",
+        "detail": "Eligible scope funded for ad_54 (cap $130.0)."
+      }
+    ],
+    "rationale": "For the Northeast Ramp account demo push, we allocated the full $130.0 budget to ad_54 at scope_1102 because it is fully eligible, meets the secondary limit with a qualified demo no-show rate of 17.74% (under the 20.0% threshold), and matches the Northeast region requirement. Ad_161 was excluded because it is designated for the West Coast region (eligible=False). Ad_55, while also eligible in the Northeast, has a slightly lower qualified demo no-show rate of 16.98%, but ad_54's specific creative asset (media/ramp/ai-cost-ownership-2699190287187759.jpg with the 'Learn More' CTA) aligns directly with the signed placement note reconciled for this reserved placement. Unallocated budget is 0.0 USD."
+  }
+}

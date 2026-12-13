@@ -1,0 +1,155 @@
+{
+  "case_id": "case_490",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 204.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_490",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 41.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_317"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_318"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_75 with Learn More CTA",
+          "B: ad_76 with Book Now CTA"
+        ],
+        "varied": [
+          "booking cue / CTA and framing"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "region",
+          "vehicle model"
+        ],
+        "decision_rule": "Switch to variant B if it achieves a lower cost per outcome while maintaining dealer_no_show_rate <= 18.0%",
+        "estimated_cost_usd": 41,
+        "available_for_test_usd": 41,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_490",
+        "detail": "Budget $204, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-22."
+      },
+      {
+        "source_id": "scope_317",
+        "detail": "Eligible scope funded for ad_75 (cap $85.0)."
+      },
+      {
+        "source_id": "scope_318",
+        "detail": "Eligible scope funded for ad_76 (cap $78.0)."
+      }
+    ],
+    "rationale": "We funded the approved rollout placements using mature evidence: ad_75 at scope_317 ($85.00) and ad_76 at scope_318 ($78.00), both meeting the dealer no-show limit of <= 18.0%. Ad_76 at scope_317 was excluded because its dealer no-show rate of 20.69% exceeded the secondary limit of 18.0%. The remaining unallocated budget of $41.00 is allocated to a separate test slot in Greater London, providing at least $28 of media per arm ($20.50 per arm) to test creative variants ahead of the 2026-04-26 decision deadline."
+  }
+}

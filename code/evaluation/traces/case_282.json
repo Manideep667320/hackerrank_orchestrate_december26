@@ -1,0 +1,109 @@
+{
+  "case_id": "case_282",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-15",
+  "objective": "net_value",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 1,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_282",
+    "allocations_json": [],
+    "unallocated_budget_usd": 150.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 196,
+        "primary": {
+          "name": "net_value",
+          "value": -1031.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.63,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_472"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "net_value",
+          "value": -1054.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_471"
+        },
+        "spend_usd": 904.12,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": -1004.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_282",
+        "detail": "Budget $150, objective net_value, limit eligible_case_return_rate <= 10.0%, as_of 2026-05-15."
+      }
+    ],
+    "rationale": "Both candidate placements (ad_33 and ad_34 at scope_471) yield negative net values based on historical performance (-1031.52 USD and -1004.22 USD respectively), failing to offer positive net contribution. Consequently, neither reservation is funded, and the entire budget of 150.00 USD is left unallocated in accordance with the decision rules. Dubai placement ad_33 @ scope_472 was excluded due to ineligibility for the Mumbai region."
+  }
+}

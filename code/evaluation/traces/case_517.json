@@ -1,0 +1,144 @@
+{
+  "case_id": "case_517",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-17",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 3,
+    "deliveries": 4,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 9,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_517",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1327"
+        },
+        "spend_usd": 622.08,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1328"
+        },
+        "spend_usd": 658.62,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_1329"
+        },
+        "spend_usd": 775.71,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_517",
+        "detail": "Budget $150, objective cost_per_outcome, limit eligible_case_return_rate <= 10.0%, as_of 2026-05-17."
+      },
+      {
+        "source_id": "scope_1328",
+        "detail": "Eligible scope funded for ad_33 (cap $150.0)."
+      }
+    ],
+    "rationale": "For case_517 under campaign_07, the entire budget of $150.0 is allocated to ad_33 at scope_1328, which meets the cost per outcome objective and satisfies the eligible case return rate limit of <= 10.0% with a verified return rate of 6.06%. Alternative placements such as ad_33 at scope_1327 and ad_34 at scope_1329 are ineligible due to scope or targeting restrictions, while ad_34 at scope_1328 is excluded because its cost per outcome ($4.57) is higher than ad_33 ($3.66). The unallocated budget is 0.0 USD, and no creative recommendations or A/B tests were requested by the prompt."
+  }
+}

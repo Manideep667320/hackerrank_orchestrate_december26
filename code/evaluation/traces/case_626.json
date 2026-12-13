@@ -1,0 +1,109 @@
+{
+  "case_id": "case_626",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "objective": "net_value",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_626",
+    "allocations_json": [],
+    "unallocated_budget_usd": 160.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 272,
+        "primary": {
+          "name": "net_value",
+          "value": -929.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_650"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 216,
+        "primary": {
+          "name": "net_value",
+          "value": -859.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_649"
+        },
+        "spend_usd": 589.6,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "net_value",
+          "value": -749.6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_626",
+        "detail": "Budget $160, objective net_value, limit substitution_rate <= 10.0%, as_of 2026-07-03."
+      }
+    ],
+    "rationale": "Both candidate placements in Atlanta (ad_81 @ scope_649 and ad_82 @ scope_649) yield negative historical net values and result in negative projected net contributions under the requested budget allocation. Consequently, no placement is funded, leaving the entire $160.0 budget unallocated to protect net value."
+  }
+}

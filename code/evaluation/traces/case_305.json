@@ -1,0 +1,175 @@
+{
+  "case_id": "case_305",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-29",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_305",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_02",
+        "scope": {
+          "scope_id": "scope_1230"
+        },
+        "spend_usd": 818.65,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.08,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.1,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_212",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 155,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 9.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_213",
+        "scope": {
+          "scope_id": "scope_1229"
+        },
+        "spend_usd": 689.43,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 8.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_213",
+        "element": "primary copy",
+        "reference": "\"Check your dresser model before you request IKEA’s free wall-anchoring kit.\"",
+        "proposed_change": "Test an alternative copy variation that leads with the safety statement found in the visual text (\"Anchoring furniture keeps homes safer\") while retaining the core callout to check the dresser model.",
+        "reason": "Ad 213 demonstrated superior performance (4.11 CPA, 8.82% secondary rejection rate) compared to ad 212, and testing a headline adjustment can further optimize conversion against the approved family context visual.",
+        "source_id": "ad_213"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_305",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_213; spend $689, 168 outcomes, CPA $4.10, kit_eligibility_rejection_rate 8.82% [passed]); arm_02 (ad_212; spend $689, 155 outcomes, CPA $4.45, kit_eligibility_rejection_rate 9.80% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A (Control): ad_213 with original copy 'Check your dresser model before you request IKEA’s free wall-anchoring kit.'",
+          "Arm B (Variant): ad_213 with revised copy leading with safety context while keeping the offer and CTA fixed."
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "media asset",
+          "destination"
+        ],
+        "decision_rule": "Switch to Arm B if it achieves a lower cost per outcome while maintaining a kit eligibility rejection rate <= 12.0%.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_305",
+        "detail": "Budget $120, objective cost_per_outcome, limit kit_eligibility_rejection_rate <= 12.0%, as_of 2026-01-29."
+      },
+      {
+        "source_id": "scope_1229",
+        "detail": "Eligible scope funded for ad_213 (cap $120.0)."
+      },
+      {
+        "source_id": "ab-test_305",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_213",
+        "detail": "Creative evidence for ad_213."
+      }
+    ],
+    "rationale": "Ad 213 at scope_1229 is fully funded with $120.00 as it meets the secondary limit of a kit eligibility rejection rate <= 12.0% (achieving 8.82%) and delivers the best cost per outcome ($4.10) for New York City dresser owners. Alternative ad_02 in Chicago and ad_212 in New York City were excluded or outperformed by ad_213. A follow-up A/B test is proposed on ad_213's rollout-ready creative to test primary copy variations while keeping the cue, audience, placement, offer, destination, and CTA fixed."
+  }
+}

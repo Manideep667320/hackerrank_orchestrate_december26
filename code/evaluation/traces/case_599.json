@@ -1,0 +1,121 @@
+{
+  "case_id": "case_599",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-09",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_599",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 9.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_59",
+        "scope": {
+          "scope_id": "scope_1359"
+        },
+        "spend_usd": 614.25,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_1358"
+        },
+        "spend_usd": 581.98,
+        "qualifying_outcomes": 105,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_599",
+        "detail": "Budget $135, objective cost_per_outcome, limit two_channel_publication_failure_rate <= 12.0%, as_of 2026-04-09."
+      },
+      {
+        "source_id": "scope_1358",
+        "detail": "Eligible scope funded for ad_58 (cap $135.0)."
+      }
+    ],
+    "rationale": "Under the placement review for case_599, ad_58 is funded with 135.0 USD at scope_1358 because it is eligible, meets the secondary limit of two_channel_publication_failure_rate <= 12.0% (at 9.68%), and matches the creative requirements of using calendar-first text proof without a checklist. Ad_59 is excluded due to ineligibility and containing a scheduling checklist, violating placement approval rules. Ad_61, while eligible, has a checklist in its copy ('Scheduling checklist') and fails the creative requirement to use calendar-first text proof with no checklist. The instruction points to the preview and both publishing statuses, and ad_58's copy ('Schedule a test post\nOpen on the calendar') correctly reflects this."
+  }
+}

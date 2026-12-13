@@ -1,0 +1,98 @@
+{
+  "case_id": "case_589",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-17",
+  "objective": "net_value",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_589",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1037"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 352,
+        "primary": {
+          "name": "net_value",
+          "value": 7505.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1038"
+        },
+        "spend_usd": 1646.88,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "net_value",
+          "value": 5009.12,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_589",
+        "detail": "Budget $125, objective net_value, limit late_gift_delivery_rate <= 8.0%, as_of 2026-12-17."
+      },
+      {
+        "source_id": "scope_1037",
+        "detail": "Eligible scope funded for ad_50 (cap $125.0)."
+      }
+    ],
+    "rationale": "The requested budget of $125.0 is fully allocated to ad_50 at scope_1037, which is verified as eligible and meets the secondary limit with a late gift delivery rate of 5.19% (under the 8.0% threshold). Ad_51 at scope_1038 was excluded from allocation because the unallocated budget is 0.0 USD. Since the question does not ask for creative edits or future A/B tests, creative recommendations and proposed comparisons are omitted."
+  }
+}

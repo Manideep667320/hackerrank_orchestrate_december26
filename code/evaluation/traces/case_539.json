@@ -1,0 +1,141 @@
+{
+  "case_id": "case_539",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_539",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_128"
+        },
+        "spend_usd": 567.84,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_143",
+        "scope": {
+          "scope_id": "scope_127"
+        },
+        "spend_usd": 668.01,
+        "qualifying_outcomes": 182,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 11.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_539",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06."
+        ],
+        "finding": "arm_01 (ad_01; spend $668, 84 outcomes, CPA $7.95, kit_eligibility_rejection_rate 10.71% [passed]); arm_02 (ad_143; spend $668, 182 outcomes, CPA $3.67, kit_eligibility_rejection_rate 11.02% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_539",
+        "detail": "Budget $120, objective cost_per_outcome, limit kit_eligibility_rejection_rate <= 12.0%, as_of 2026-01-30."
+      },
+      {
+        "source_id": "scope_127",
+        "detail": "Eligible scope funded for ad_143 (cap $120.0)."
+      },
+      {
+        "source_id": "ab-test_539",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      }
+    ],
+    "rationale": "The account team allocated $120.0 to ad_143 at scope_127 to drive verified eligible wall-anchoring kit requests under the cost_per_outcome objective, while successfully meeting the secondary limit of kit_eligibility_rejection_rate <= 12.0% (actual 11.02%). Alternative ad_05 was excluded due to being ineligible, and ad_01 was outperformed by the variant ad_143 in the completed A/B test (ab-test_539). With unallocated budget at $0.0, no further tests or allocations are required."
+  }
+}

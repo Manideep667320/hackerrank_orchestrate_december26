@@ -1,0 +1,154 @@
+{
+  "case_id": "case_427",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-09",
+  "objective": "cost_per_outcome",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_427",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 36,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.9,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.68,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_245"
+        },
+        "spend_usd": 180.63,
+        "qualifying_outcomes": 93,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 1.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 11.2,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_185",
+        "scope": {
+          "scope_id": "scope_244"
+        },
+        "spend_usd": 212.49,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_185",
+        "element": "primary copy",
+        "reference": "Run the starter tests before submitting your first agent-change review.",
+        "proposed_change": "Maintain the opening line addition (\"Run the starter tests before submitting your first agent-change review.\") that was tested in Arm B (ad_185) relative to the control (ad_135).",
+        "reason": "Adding this opening line successfully improved qualifying outcomes from 36 to 78 and lowered the cost per outcome from $5.90 to $2.72 while maintaining test failure rates within the required limit.",
+        "source_id": "ad_185"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_427",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Cursor control in Northeast. The caption opens with “Run one prompt across multiple models. Pick the best output, then ship. Review your agent’s work…” The button reads “Open the starter exercise”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Cursor control ran on LinkedIn feed in Northeast on 2026-07-30."
+        ],
+        "finding": "arm_01 (ad_135; spend $212, 36 outcomes, CPA $5.90, first_exercise_test_failure_rate 10.68% [passed]); arm_02 (ad_185; spend $212, 78 outcomes, CPA $2.72, first_exercise_test_failure_rate 10.87% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_427",
+        "detail": "Budget $125, objective cost_per_outcome, limit first_exercise_test_failure_rate <= 12.0%, as_of 2026-10-09."
+      },
+      {
+        "source_id": "scope_244",
+        "detail": "Eligible scope funded for ad_185 (cap $125.0)."
+      },
+      {
+        "source_id": "ab-test_427",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_185",
+        "detail": "Creative evidence for ad_185."
+      }
+    ],
+    "rationale": "The account team's claimed creative edit—adding the opening line \"Run the starter tests before submitting your first agent-change review.\" to ad_185—is verified by completed test ab-test_427, yielding 78 outcomes at a reduced CPA of $2.72 compared to the control ad_135 (36 outcomes at $5.90 CPA) while keeping the first exercise test failure rate at 10.87% (below the 12.0% secondary limit). We can claim this specific copy edit successfully improves passing agent changes on first submitted reviews. This winning variation is funded and deployed via ad_185 in the Northeast region under scope_244 with the allocated $125.00 budget (leaving $0.00 unallocated). Alternative ad_136 was excluded because it is ineligible for this specific scope and region."
+  }
+}

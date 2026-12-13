@@ -1,0 +1,134 @@
+{
+  "case_id": "case_267",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-21",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_267",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1194"
+        },
+        "spend_usd": 174.39,
+        "qualifying_outcomes": 45,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_49",
+        "scope": {
+          "scope_id": "scope_1195"
+        },
+        "spend_usd": 197.22,
+        "qualifying_outcomes": 63,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.13,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "primary copy",
+        "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "proposed_change": "Update the primary copy to explicitly mention cost and capacity sizing guide messaging, fulfilling the placement review requirement.",
+        "reason": "Placement approval requires the shipped creative to explicitly use cost and capacity sizing guide messaging.",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_267",
+        "detail": "Budget $120, objective cost_per_outcome, limit failed_guide_delivery_rate <= 8.0%, as_of 2026-08-21."
+      },
+      {
+        "source_id": "scope_1194",
+        "detail": "Eligible scope funded for ad_46 (cap $120.0)."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Creative evidence for ad_46."
+      }
+    ],
+    "rationale": "Ad 46 is funded under scope_1194 with the full budget of $120.00 as it meets the secondary limit of failed_guide_delivery_rate <= 8.0% (5.0%) and is eligible. Ad 47 is not selected for funding within this allocation, and ad_49 is excluded due to being in an ineligible scope (scope_1195). Creative recommendations are provided to update ad_46's copy to include the required cost and capacity sizing guide message for placement approval."
+  }
+}

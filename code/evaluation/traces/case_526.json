@@ -1,0 +1,132 @@
+{
+  "case_id": "case_526",
+  "campaign_id": "campaign_21",
+  "as_of": "2026-10-15",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_526",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "allocation_usd": 65
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 30.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_97",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.87,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_990"
+        },
+        "spend_usd": 903.87,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.27,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.91,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_98",
+        "scope": {
+          "scope_id": "scope_991"
+        },
+        "spend_usd": 960.41,
+        "qualifying_outcomes": 55,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_526",
+        "detail": "Budget $130, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-10-15."
+      },
+      {
+        "source_id": "scope_990",
+        "detail": "Eligible scope funded for ad_97 (cap $65.0)."
+      },
+      {
+        "source_id": "scope_991",
+        "detail": "Eligible scope funded for ad_98 (cap $35.0)."
+      }
+    ],
+    "rationale": "We are funding $65.00 for ad_97 at scope_990 in Colorado, as it delivers a strong cost per outcome of $5.87 with a 5.88% seven-day uninstall rate, comfortably below the 10.0% secondary limit. We are also allocating $35.00 to ad_98 at scope_991 in Texas, which meets the uninstall rate limit at 6.25% despite a higher cost per outcome of $17.46. Ad_98 at scope_990 was excluded due to its higher cost per outcome ($10.27) compared to ad_97 in the same market. The remaining $30.00 is left as unallocated budget due to strict adherence to the deterministic allocations provided."
+  }
+}

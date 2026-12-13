@@ -1,0 +1,141 @@
+{
+  "case_id": "case_486",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-18",
+  "objective": "cost_per_outcome",
+  "budget_usd": 140.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_486",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "allocation_usd": 140
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_165",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_183"
+        },
+        "spend_usd": 614.18,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_184"
+        },
+        "spend_usd": 522.06,
+        "qualifying_outcomes": 224,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 3.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_486",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the DraftKings control in designated area A. The caption opens with “Want to see how Battle Royale works? Eligible adults can open the DraftKings fantasy app and explore the…” The button reads “Install Now”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The DraftKings control ran on Facebook feed in designated area A on 2026-09-04."
+        ],
+        "finding": "arm_01 (ad_63; spend $614, 91 outcomes, CPA $6.75, install_eligibility_rejection_rate 3.66% [passed]); arm_02 (ad_165; spend $614, 189 outcomes, CPA $3.25, install_eligibility_rejection_rate 4.35% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_486",
+        "detail": "Budget $140, objective cost_per_outcome, limit install_eligibility_rejection_rate <= 5.0%, as_of 2026-09-18."
+      },
+      {
+        "source_id": "scope_183",
+        "detail": "Eligible scope funded for ad_165 (cap $140.0)."
+      },
+      {
+        "source_id": "ab-test_486",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      }
+    ],
+    "rationale": "For case_486, the account team's claim regarding the single creative edit is fully supported by completed A/B test ab-test_486. Specifically, adding the opening copy line (\"Eligible adults can open the fantasy app to see the Battle Royale format.\") and changing the CTA from \"Install Now\" to \"Learn More\" (represented by ad_165) successfully lowered the cost per eligible first app open from $6.75 (control ad_63) to $3.25, while maintaining an install eligibility rejection rate of 4.35% (meeting the secondary limit of <= 5.0%). Allocation of the $140.00 budget is fully directed to ad_165 at scope_183, leaving 0.0 unallocated. Since the user question did not request new creative edits or a proposed future A/B test, creative_recommendations is empty and proposed_comparison is null."
+  }
+}

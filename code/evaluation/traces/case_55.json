@@ -1,0 +1,134 @@
+{
+  "case_id": "case_55",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_55",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 60.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 266.9,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_339"
+        },
+        "spend_usd": 133.45,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 13.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_338"
+        },
+        "spend_usd": 316.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "element": "primary copy",
+        "reference": "Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "proposed_change": "Revise the primary copy and CTA to match the successful direct-download intent of ad_47 ('Download the NVIDIA DGX guide to explore cost and capacity considerations...').",
+        "reason": "Account note rules state to recommend a follow-up creative test for ad_46 only if the current cohort has a settled count of zero outcomes (ad_46 @ scope_338 has spend=266.9 and outcomes=0).",
+        "source_id": "ad_46"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_55",
+        "detail": "Budget $120, objective cost_per_outcome, limit failed_guide_delivery_rate <= 8.0%, as_of 2026-08-19."
+      },
+      {
+        "source_id": "scope_338",
+        "detail": "Eligible scope funded for ad_47 (cap $60.0)."
+      },
+      {
+        "source_id": "ad_46",
+        "detail": "Creative evidence for ad_46."
+      }
+    ],
+    "rationale": "Ad_47 is funded with $60 under scope_338 because it delivers confirmed outcomes at an efficient cost per outcome ($5.28) well within the secondary failed guide delivery rate limit of 8.0%. Ad_46 @ scope_338 was excluded from further live allocation due to a settled count of zero outcomes despite $266.9 in spend, triggering the required creative recommendation edit. The remaining $60.0 remains unallocated pending further optimizations."
+  }
+}

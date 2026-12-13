@@ -1,0 +1,121 @@
+{
+  "case_id": "case_406",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-04",
+  "objective": "cost_per_outcome",
+  "budget_usd": 145.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 2,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_406",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 352.45,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_113",
+        "scope": {
+          "scope_id": "scope_535"
+        },
+        "spend_usd": 176.25,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 17.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_114",
+        "scope": {
+          "scope_id": "scope_534"
+        },
+        "spend_usd": 418.5,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.48,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_406",
+        "detail": "Budget $145, objective cost_per_outcome, limit post_publish_verification_failure_rate <= 10.0%, as_of 2026-02-04."
+      },
+      {
+        "source_id": "scope_534",
+        "detail": "Eligible scope funded for ad_114 (cap $72.0)."
+      }
+    ],
+    "rationale": "For campaign_24 under case_406, ad_114 is allocated $72.0 at scope_534 with a strong cost per outcome of $8.37 and a verified post-publish verification failure rate of 7.48%, meeting the secondary limit of <= 10.0%. The remaining unallocated budget is $73.0. According to the account note, a follow-up creative test for ad_113 is recommended only if the current cohort has a settled count of zero; since ad_113 has a pending outcome count (outcomes=None, cost_per_outcome=None(pending)) and its current cohort count is not confirmed at zero settled outcomes, a follow-up creative test is not recommended at this time."
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "case_id": "case_162",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "objective": "cost_per_outcome",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_162",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_169",
+        "scope": {
+          "scope_id": "scope_1147"
+        },
+        "spend_usd": 515.28,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1146"
+        },
+        "spend_usd": 455.64,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_162",
+        "detail": "Budget $155, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-24."
+      },
+      {
+        "source_id": "scope_1146",
+        "detail": "Eligible scope funded for ad_75 (cap $155.0)."
+      }
+    ],
+    "rationale": "Ad 75 is reserved for the Greater London consideration slot with the full budget of $155.00 because it is eligible, meets the regional requirement, satisfies the secondary dealer no-show rate limit of 14.0% <= 18.0%, and uses the signed creative asset featuring the white Renault Kangoo Van with the caption 'Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.' and button 'Learn More'. Ad 169 is excluded due to being in the West Midlands region (ineligible for Greater London), and ad 76 is an alternative unit in Greater London that was not selected for this specific slot. An eligible business is credited once it attends a Kangoo E-Tech drive in the featured trim."
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "case_id": "case_192",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-16",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 6
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_192",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_181",
+        "scope": {
+          "scope_id": "scope_1162"
+        },
+        "spend_usd": 512.52,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.08,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_200",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 123,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_201",
+        "scope": {
+          "scope_id": "scope_1161"
+        },
+        "spend_usd": 685.71,
+        "qualifying_outcomes": 141,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.86,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_201",
+        "element": "video opening / training camp segment",
+        "reference": "00:31.7–00:33.0",
+        "proposed_change": "Test an alternative opening segment focusing on the workout/training camp portion (00:31.7–00:33.0) instead of the hotel room intro to drive higher initial engagement.",
+        "reason": "Segment video-segment_561 captured strong initial CTA clicks and performed under ad_201 which won the completed California test.",
+        "source_id": "video-segment_561"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_192",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_201; spend $686, 141 outcomes, CPA $4.86, eligible_soundgear_clips_return_rate 6.35% [passed]); arm_02 (ad_200; spend $686, 123 outcomes, CPA $5.57, eligible_soundgear_clips_return_rate 6.67% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A (Control): ad_201 featuring current video segment and copy 'See how JBL Soundgear Clips sit on the ear during an everyday workout.'",
+          "Arm B (Variant): ad_201 with creative edit leading with video-segment_561 (00:31.7–00:33.0)."
+        ],
+        "varied": [
+          "opening video segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination",
+          "primary copy"
+        ],
+        "decision_rule": "Switch to Arm B if it maintains a lower cost per outcome and keeps eligible_soundgear_clips_return_rate <= 10.0%.",
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_192",
+        "detail": "Budget $150, objective cost_per_outcome, limit eligible_soundgear_clips_return_rate <= 10.0%, as_of 2026-07-16."
+      },
+      {
+        "source_id": "scope_1161",
+        "detail": "Eligible scope funded for ad_201 (cap $150.0)."
+      },
+      {
+        "source_id": "ab-test_192",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "video-segment_565",
+        "detail": "Creative evidence for ad_200 (00:01–00:03)."
+      },
+      {
+        "source_id": "video-segment_561",
+        "detail": "Creative evidence for ad_201."
+      }
+    ],
+    "rationale": "Ad variant ad_201 is funded with the complete $150.0 budget for the California open-ear placement based on winning completed trial ab-test_192 with a superior CPA of $4.86 and a return rate of 6.35%. Ad_200 was excluded due to a higher CPA ($5.57), and ad_181 was excluded as it runs in Florida. A follow-up A/B test is proposed to isolate and test an alternative video segment on ad_201 while keeping all other brand elements fixed."
+  }
+}

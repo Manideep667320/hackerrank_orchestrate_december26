@@ -1,0 +1,132 @@
+{
+  "case_id": "case_353",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 140.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_353",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "spend_usd": 305.07,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.36,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_867"
+        },
+        "spend_usd": 305.07,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_868"
+        },
+        "spend_usd": 324.12,
+        "qualifying_outcomes": 21,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 15.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_353",
+        "detail": "Budget $140, objective cost_per_outcome, limit live_mode_misrouting_rate <= 2.0%, as_of 2026-10-22."
+      },
+      {
+        "source_id": "scope_867",
+        "detail": "Eligible scope funded for ad_107 (cap $70.0)."
+      },
+      {
+        "source_id": "scope_868",
+        "detail": "Eligible scope funded for ad_108 (cap $35.0)."
+      }
+    ],
+    "rationale": "Funding is allocated based on deterministic delivery results and available room in each approved market, with $70 assigned to ad_107 at scope_867 and $35 assigned to ad_108 at scope_868, totaling $105 in allocated spend. Ad_108 at scope_867 was excluded from receiving further budget due to its higher cost per outcome ($10.17) compared to ad_107 ($6.36) within the same scope. The remaining $35.0 is left as unallocated budget as all available approved market room under the caps has been utilized."
+  }
+}

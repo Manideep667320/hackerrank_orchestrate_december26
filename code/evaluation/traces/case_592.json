@@ -1,0 +1,168 @@
+{
+  "case_id": "case_592",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 204.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_592",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "allocation_usd": 78
+      }
+    ],
+    "unallocated_budget_usd": 57.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 23,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.52,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_315"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 30,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 20.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_316"
+        },
+        "spend_usd": 104.0,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "element": "dealer_no_show_rate",
+        "reference": "dealer_no_show_rate=20.69%(confirmed) at scope_315",
+        "proposed_change": "Incorporate a clearer booking cue and upfront confirmation details to address high dealer no-show rates in Greater London.",
+        "reason": "ad_76 at scope_315 achieved a strong cost per outcome of $3.47 but failed the secondary limit with a dealer no-show rate of 20.69%, exceeding the 18.0% threshold.",
+        "source_id": "ad_76"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_75 with 'Learn More' CTA and discover-oriented copy in Greater London",
+          "B: ad_76 with 'Book Now' CTA and direct test drive booking cue in Greater London, adjusted for no-show mitigation"
+        ],
+        "varied": [
+          "primary copy and CTA"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "region"
+        ],
+        "decision_rule": "Switch rollout preference to variant B if it achieves lower cost per outcome while maintaining a dealer no-show rate <= 18.0%.",
+        "estimated_cost_usd": 57,
+        "available_for_test_usd": 57,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_592",
+        "detail": "Budget $204, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-22."
+      },
+      {
+        "source_id": "scope_315",
+        "detail": "Eligible scope funded for ad_75 (cap $69.0)."
+      },
+      {
+        "source_id": "scope_316",
+        "detail": "Eligible scope funded for ad_76 (cap $78.0)."
+      },
+      {
+        "source_id": "ad_76",
+        "detail": "Creative evidence for ad_76."
+      }
+    ],
+    "rationale": "Rollout placements are funded for ad_75 at scope_315 ($69) and ad_76 at scope_316 ($78) since both meet the secondary limit of dealer no-show rate <= 18.0%. ad_76 at scope_315 was excluded from rollout because its dealer no-show rate of 20.69% exceeded the 18.0% limit despite a strong cost per outcome of $3.47. The remaining unallocated budget of $57.0 supports a separate test slot in Greater London divided into two arms of $28.50 each, meeting the $28 minimum media requirement per arm and supporting the April 26, 2026 decision deadline."
+  }
+}

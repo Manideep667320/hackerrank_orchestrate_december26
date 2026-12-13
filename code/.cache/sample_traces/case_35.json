@@ -1,0 +1,98 @@
+{
+  "case_id": "case_35",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-15",
+  "objective": "cost_per_outcome",
+  "budget_usd": 70.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_35",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 20.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "spend_usd": 45.0,
+        "qualifying_outcomes": 15,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_126"
+        },
+        "spend_usd": 60.0,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 10.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_35",
+        "detail": "Budget $70, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-15."
+      },
+      {
+        "source_id": "scope_126",
+        "detail": "Eligible scope funded for ad_76 (cap $50.0)."
+      }
+    ],
+    "rationale": "Today's $70 budget is allocated with $50 to ad_76 (hitting its cap of $50.0) based on the signed ad limits, leaving $20.0 unallocated because the cheaper West Midlands Renault dealer for ad_75 has stopped taking appointments. We would ask the dealer for ad_75 to reopen their appointment schedule to absorb the unused money, as historical data shows ad_75 achieves a cost per attended drive of $3.0 compared to $5.0 for ad_76, while both maintain a compliant dealer no-show rate of 10.0%."
+  }
+}

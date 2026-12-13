@@ -1,0 +1,158 @@
+{
+  "case_id": "case_232",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 2,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_232",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 480.52,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_440"
+        },
+        "spend_usd": 404.64,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_441"
+        },
+        "spend_usd": 202.32,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 25.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual layout and caption emphasis",
+        "reference": "ad_102: copy='Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.' and visual_summary='An ad creative featuring two polaroid-style photos on a light grey textured background...'",
+        "proposed_change": "Follow up with a revised creative test for ad_102 since the current cohort has a settled count of zero outcomes, shifting visual emphasis from polaroid photo prints to direct product lifestyle imagery or clearer hero-cup presentation.",
+        "reason": "Account rules dictate a follow-up creative test for ad_102 only if the current cohort has a settled count of zero outcomes, which is the case here.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_102 current polaroid-style visual format",
+          "B: ad_102 revised creative format with direct product lifestyle emphasis"
+        ],
+        "varied": [
+          "visual presentation format"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "primary copy"
+        ],
+        "decision_rule": "Select the variant yielding the lower cost per outcome while maintaining paid_pickup_cancellation_rate <= 8.0%",
+        "estimated_cost_usd": 68,
+        "available_for_test_usd": 68,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_232",
+        "detail": "Budget $135, objective cost_per_outcome, limit paid_pickup_cancellation_rate <= 8.0%, as_of 2026-07-22."
+      },
+      {
+        "source_id": "scope_440",
+        "detail": "Eligible scope funded for ad_101 (cap $67.0)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Creative evidence for ad_102."
+      }
+    ],
+    "rationale": "Ad_101 is funded with $67 of the $135.0 budget as it meets performance requirements with an established cost per outcome of $10.01 and a cancellation rate of 5.94%. Ad_102 at scope_440 is excluded from active scaling due to a settled count of zero outcomes despite spending $404.64, while ad_102 at scope_441 is ineligible due to region constraints. The remaining $68.0 unallocated budget is fully available to fund a proposed creative follow-up test for ad_102 by the 2026-07-24 deadline."
+  }
+}

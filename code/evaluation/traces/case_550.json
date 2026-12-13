@@ -1,0 +1,154 @@
+{
+  "case_id": "case_550",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-19",
+  "objective": "max_confirmed_outcomes",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_550",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 91,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 91,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.49,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_132"
+        },
+        "spend_usd": 735.0,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 189,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_145",
+        "scope": {
+          "scope_id": "scope_131"
+        },
+        "spend_usd": 864.64,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 154,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 5.36,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_145",
+        "element": "primary copy",
+        "reference": "Check holiday pickup availability for this Apple Watch before you order.\nApple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See Target.com/CircleCard for details. Available at Target",
+        "proposed_change": "Apply the proposed creative edit adding the opening line 'Check holiday pickup availability for this Apple Watch before you order.' to the existing ad copy in Twin Cities before the next flight.",
+        "reason": "The completed A/B test (ab-test_550) in Twin Cities demonstrated that variant ad_145 with this opening line generated 154 net fulfilled outcomes compared to 91 for control ad_09, while maintaining a late gift fulfillment rate of 5.36% (well below the 6.0% limit).",
+        "source_id": "ad_145"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_550",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Target control in Twin Cities. Arm B contains the change. Added an opening line to the existing ad copy. The caption opens with “Apple Watch Series 12. Buy now & save 5% with Target Circle Card. Restrictions apply. See…” The button reads “Shop Now”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Target control ran on Facebook feed in Twin Cities on 2026-12-07."
+        ],
+        "finding": "arm_01 (ad_09; spend $865, 91 outcomes, CPA $9.50, late_gift_fulfillment_rate 5.49% [passed]); arm_02 (ad_145; spend $865, 154 outcomes, CPA $5.61, late_gift_fulfillment_rate 5.36% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_550",
+        "detail": "Budget $125, objective max_confirmed_outcomes, limit late_gift_fulfillment_rate <= 6.0%, as_of 2026-12-19."
+      },
+      {
+        "source_id": "scope_131",
+        "detail": "Eligible scope funded for ad_145 (cap $125.0)."
+      },
+      {
+        "source_id": "ab-test_550",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_145",
+        "detail": "Creative evidence for ad_145."
+      }
+    ],
+    "rationale": "The team should apply the proposed creative edit (ad_145) in Twin Cities because the completed A/B test (ab-test_550) proved it successfully increased net fulfilled featured Apple units to 154 outcomes while satisfying the secondary limit of a 5.36% late gift fulfillment rate. Alternative ad_11 was excluded because it belongs to an ineligible scope in Chicago, and ad_09 served as the lower-performing control arm. With 125.0 USD allocated entirely to ad_145, no unallocated budget remains, and the creative change is fully validated for the next flight."
+  }
+}

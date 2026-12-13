@@ -1,0 +1,150 @@
+{
+  "case_id": "case_123",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-25",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_123",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_218"
+        },
+        "spend_usd": 515.16,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 78,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.77,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 6.6,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_176",
+        "scope": {
+          "scope_id": "scope_217"
+        },
+        "spend_usd": 606.06,
+        "qualifying_outcomes": 162,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 7.5,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_176",
+        "element": "primary copy and CTA",
+        "reference": "Added an opening line to the existing ad copy: “Picking up one tiramisu tea? Check which drinks your shop has available.\nWhich tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE shop.” and CTA changed from no label to “Learn More”.",
+        "proposed_change": "Incorporate the proven opening hook that prompts pickup availability checks and add the “Learn More” call-to-action button to future creative rollouts.",
+        "reason": "The A/B test (ab-test_123) proved that adding this opening copy line and the “Learn More” CTA improved fulfilled paid featured-drink orders, lowering CPA from $7.77 (ad_102) to $3.74 (ad_176) while keeping the cancellation rate within the secondary limit (7.5% <= 8.0%).",
+        "source_id": "ab-test_123"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_123",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the CHAGEE control in Los Angeles. The caption opens with “Which tiramisu tea are you picking up? Choose Da Hong Pao oolong or matcha at a participating CHAGEE…” The ad has no CTA label. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The CHAGEE control ran on Instagram feed in Los Angeles on 2026-07-12."
+        ],
+        "finding": "arm_01 (ad_102; spend $606, 78 outcomes, CPA $7.77, paid_pickup_cancellation_rate 6.60% [passed]); arm_02 (ad_176; spend $606, 162 outcomes, CPA $3.74, paid_pickup_cancellation_rate 7.50% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_123",
+        "detail": "Budget $135, objective cost_per_outcome, limit paid_pickup_cancellation_rate <= 8.0%, as_of 2026-07-25."
+      },
+      {
+        "source_id": "scope_217",
+        "detail": "Eligible scope funded for ad_176 (cap $135.0)."
+      },
+      {
+        "source_id": "ab-test_123",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      }
+    ],
+    "rationale": "We can claim that the single creative edit tested in ab-test_123—adding an opening line about picking up tiramisu tea and updating the CTA to “Learn More”—directly drove the improvement in fulfilled paid featured-drink orders, reducing CPA from $7.77 to $3.74 while maintaining a safe cancellation rate of 7.5%. We can repeat this winning creative formula (ad_176) across eligible placements in Los Angeles under scope_217, where the full $135.00 budget is allocated. Alternative ad_101 at scope_218 was excluded due to ineligibility in the current scope allocation, and no additional creative recommendations or proposed comparisons were requested beyond explaining the confirmed creative edit impact."
+  }
+}

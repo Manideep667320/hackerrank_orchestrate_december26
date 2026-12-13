@@ -1,0 +1,154 @@
+{
+  "case_id": "case_393",
+  "campaign_id": "campaign_01",
+  "as_of": "2026-01-30",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_393",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_01",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.71,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_05",
+        "scope": {
+          "scope_id": "scope_130"
+        },
+        "spend_usd": 394.8,
+        "qualifying_outcomes": 155,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.55,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_144",
+        "scope": {
+          "scope_id": "scope_129"
+        },
+        "spend_usd": 464.45,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.57,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "kit_eligibility_rejection_rate",
+          "value": 10.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_144",
+        "element": "primary copy and CTA",
+        "reference": "Check your dresser model before requesting the free anchoring kit.\nOwn an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free anchoring kit.",
+        "proposed_change": "Maintain the winning creative edit featuring the added opening line (“Check your dresser model before requesting the free anchoring kit.”) and updated CTA (“See Details”) when scaling or repeating the campaign.",
+        "reason": "Completed A/B test ab-test_393 proved that adding this opening copy line and changing the CTA from “Learn More” to “See Details” improved qualifying outcomes from 60 to 130 and reduced CPA from $7.74 to $3.57 while maintaining eligibility limits.",
+        "source_id": "ad_144"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_393",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the IKEA control in New York City. The caption opens with “Own an eligible IKEA dresser and need a replacement wall anchor? Check your model and request the free…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The IKEA control ran on Instagram feed in New York City on 2025-12-06."
+        ],
+        "finding": "arm_01 (ad_01; spend $464, 60 outcomes, CPA $7.74, kit_eligibility_rejection_rate 10.71% [passed]); arm_02 (ad_144; spend $464, 130 outcomes, CPA $3.57, kit_eligibility_rejection_rate 10.89% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_393",
+        "detail": "Budget $120, objective cost_per_outcome, limit kit_eligibility_rejection_rate <= 12.0%, as_of 2026-01-30."
+      },
+      {
+        "source_id": "scope_129",
+        "detail": "Eligible scope funded for ad_144 (cap $120.0)."
+      },
+      {
+        "source_id": "ab-test_393",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_144",
+        "detail": "Creative evidence for ad_144."
+      }
+    ],
+    "rationale": "The account team can claim that adding the specific opening copy line and updating the CTA to “See Details” successfully improved verified eligible kit requests, driving 130 qualifying outcomes at a reduced CPA of $3.57 compared to the control's $7.74. This winning creative can be repeated in regions targeting dresser owners looking up anchoring instructions, such as New York City under scope_129 where ad_144 is allocated the full $120.00 budget. Ad_05 @ scope_130 was excluded from current allocation because it is marked ineligible."
+  }
+}

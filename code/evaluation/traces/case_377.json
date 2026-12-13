@@ -1,0 +1,134 @@
+{
+  "case_id": "case_377",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-06",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_377",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 256,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1267"
+        },
+        "spend_usd": 1666.08,
+        "qualifying_outcomes": 480,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1266"
+        },
+        "spend_usd": 1414.72,
+        "qualifying_outcomes": 320,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "breakfast deal framing",
+        "reference": "ad_17 (Dunkin’): copy=\"Everything you want in one breakfast deal: a bacon, egg & cheese, medium coffee, and six hash browns for $6. Only at Dunkin'.\"",
+        "proposed_change": "Introduce a bundled value breakfast/coffee deal framework into the next creative test brief, inspired by Dunkin's direct pricing and meal packaging strategy.",
+        "reason": "Dunkin's peer ad successfully leverages a clear, bundled value proposition that can be adapted to set an engagement and conversion target for upcoming Starbucks creative tests.",
+        "source_id": "ad_17"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_377",
+        "detail": "Budget $130, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-06-06."
+      },
+      {
+        "source_id": "scope_1266",
+        "detail": "Eligible scope funded for ad_13 (cap $130.0)."
+      },
+      {
+        "source_id": "ad_17",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "We funded ad_13 at scope_1266 with the allocated $130.00 because it meets the seven-day uninstall rate limit of <=10.0% (at 6.52%) and achieves a strong cost per outcome of $4.42 for first fulfilled orders. Ad_12 at scope_1266 was excluded because ad_13 delivers a superior cost per outcome ($4.42 vs $5.53) and lower uninstall rate (6.52% vs 7.69%) under the exact same scope and budget. Scope_1267 was excluded due to ineligibility for this specific client request. Dunkin's peer ad copy provides a valuable pricing-and-bundle benchmark to guide the next creative test."
+  }
+}

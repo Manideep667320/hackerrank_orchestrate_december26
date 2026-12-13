@@ -1,0 +1,128 @@
+{
+  "case_id": "case_197",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-24",
+  "objective": "max_confirmed_outcomes",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 1,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_197",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "allocation_usd": 69
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "allocation_usd": 17
+      }
+    ],
+    "unallocated_budget_usd": 69.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 130,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.66,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_418"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 155,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 155,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_417"
+        },
+        "spend_usd": 432.6,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 100,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.31,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_197",
+        "detail": "Budget $155, objective max_confirmed_outcomes, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-24."
+      },
+      {
+        "source_id": "scope_417",
+        "detail": "Eligible scope funded for ad_75 (cap $69.0)."
+      }
+    ],
+    "rationale": "For Greater London Renault dealers under case_id case_197, ad_75 at scope_417 is funded with a signed allocation of $69, projecting 20 outcomes ($69 / $432.6 * 130 = 20.73, rounded down to 20), meeting the secondary limit with a 15.66% dealer no-show rate. Ad_76 at scope_417 is allocated $17, projecting 3 outcomes ($17 / $432.6 * 100 = 3.92, rounded down to 3) with a 15.31% no-show rate. Ad_75 @ scope_418 is excluded because its region (Lyon) does not match Greater London. The remaining unallocated budget of $69.0 cannot fund another complete block of either ad."
+  }
+}

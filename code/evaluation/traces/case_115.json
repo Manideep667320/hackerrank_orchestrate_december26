@@ -1,0 +1,98 @@
+{
+  "case_id": "case_115",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-17",
+  "objective": "max_confirmed_outcomes",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_115",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "allocation_usd": 125
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_704"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 128,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 1.96,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_705"
+        },
+        "spend_usd": 801.44,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 80,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 2.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_115",
+        "detail": "Budget $125, objective max_confirmed_outcomes, limit late_gift_fulfillment_rate <= 6.0%, as_of 2026-12-17."
+      },
+      {
+        "source_id": "scope_704",
+        "detail": "Eligible scope funded for ad_09 (cap $125.0)."
+      }
+    ],
+    "rationale": "Based on the deterministic allocation of 125.0 USD to ad_09 at scope_704, no additional spend can be used because the unallocated budget is 0.0 USD. Ad_09 fully meets the secondary limit with a late gift fulfillment rate of 1.96% (well below the 6.0% maximum) and provides verified outcomes for featured Apple units. Alternative placement ad_11 at scope_705 was excluded due to the lack of unallocated budget and fixed allocation constraints."
+  }
+}

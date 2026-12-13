@@ -1,0 +1,86 @@
+{
+  "case_id": "case_569",
+  "campaign_id": "campaign_11",
+  "as_of": "2026-12-16",
+  "objective": "net_value",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_569",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_50",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 260,
+        "primary": {
+          "name": "net_value",
+          "value": -921.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_51",
+        "scope": {
+          "scope_id": "scope_1444"
+        },
+        "spend_usd": 921.05,
+        "qualifying_outcomes": 208,
+        "primary": {
+          "name": "net_value",
+          "value": -921.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_delivery_rate",
+          "value": 4.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_569",
+        "detail": "Budget $125, objective net_value, limit late_gift_delivery_rate <= 8.0%, as_of 2026-12-16."
+      }
+    ],
+    "rationale": "To maximize contribution from retained eligible units under the $125.0 budget, we evaluate ad_50 ($18 signed contribution per qualifying unit) and ad_51 ($25 signed contribution per qualifying unit). Both placements satisfy the late gift delivery rate limit of <= 8.0% (ad_50 at 4.29% and ad_51 at 4.84%). Because ad_51 yields a higher contribution per qualifying unit ($25 versus $18), ad_51 should lead the $125 block to maximize net value."
+  }
+}

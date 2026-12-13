@@ -1,0 +1,141 @@
+{
+  "case_id": "case_639",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 3,
+    "deliveries": 4,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 4,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 3,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_639",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_188",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.28,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1455"
+        },
+        "spend_usd": 115.62,
+        "qualifying_outcomes": 16,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1456"
+        },
+        "spend_usd": 98.27,
+        "qualifying_outcomes": 32,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.07,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_639",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Amul control in Nashik. Arm B contains the change. Primary ad copy language from English to Marathi. The caption opens with “In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.” The button reads “Learn more”."
+        ],
+        "held_fixed": [
+          "The Amul control ran on Facebook feed in Nashik on 2026-05-11. Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, destination, CTA label, and total arm spend."
+        ],
+        "finding": "arm_01 (ad_71; spend $116, 16 outcomes, CPA $7.23, invalid_campaign_code_rate 9.17% [passed]); arm_02 (ad_188; spend $116, 27 outcomes, CPA $4.28, invalid_campaign_code_rate 8.41% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_639",
+        "detail": "Budget $150, objective cost_per_outcome, limit invalid_campaign_code_rate <= 10.0%, as_of 2026-05-22."
+      },
+      {
+        "source_id": "scope_1455",
+        "detail": "Eligible scope funded for ad_188 (cap $150.0)."
+      },
+      {
+        "source_id": "ab-test_639",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      }
+    ],
+    "rationale": "Ad variant ad_188 is funded with the full 150.00 USD budget because it successfully meets the secondary limit of an invalid campaign code rate of 8.41% (below the 10.0% threshold) and delivered superior performance with 27 qualifying outcomes at a cost per outcome of 4.28 USD compared to ad_71. Ad variant ad_72 is excluded because its scope is locked to Parbhani rather than Panchvati, Nashik. There is zero unallocated budget remaining."
+  }
+}

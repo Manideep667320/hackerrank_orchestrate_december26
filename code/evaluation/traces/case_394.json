@@ -1,0 +1,238 @@
+{
+  "case_id": "case_394",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-05",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 3,
+    "deliveries": 6,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 14,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 6,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 6
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_394",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_895"
+        },
+        "spend_usd": 312.12,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_897"
+        },
+        "spend_usd": 589.56,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.75,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_895"
+        },
+        "spend_usd": 312.12,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_897"
+        },
+        "spend_usd": 832.32,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.37,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_192",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 68,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.73,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 5.13,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_193",
+        "scope": {
+          "scope_id": "scope_896"
+        },
+        "spend_usd": 593.44,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_394",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_193; spend $593, 130 outcomes, CPA $4.56, seven_day_uninstall_rate 6.54% [passed]); arm_02 (ad_192; spend $593, 68 outcomes, CPA $8.73, seven_day_uninstall_rate 5.13% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_193 featuring CTA \"Install Now\" and copy \"Order in the Starbucks app and choose a pickup time at a participating store.\"",
+          "Variant: A localized or segmented follow-up test varying the video pacing around video-segment_514 (03.2–07.1)"
+        ],
+        "varied": [
+          "video pacing or highlight sequence based on high-performing video segments"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination",
+          "cue"
+        ],
+        "decision_rule": "Select the arm achieving the lower cost per outcome while maintaining seven_day_uninstall_rate <= 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_394",
+        "detail": "Budget $130, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-06-05."
+      },
+      {
+        "source_id": "scope_896",
+        "detail": "Eligible scope funded for ad_193 (cap $130.0)."
+      },
+      {
+        "source_id": "ab-test_394",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "video-segment_514",
+        "detail": "Creative evidence for ad_193 (00:03–00:07)."
+      }
+    ],
+    "rationale": "Seattle's pickup placement is funded with $130.0 allocated entirely to ad_193 on scope_896, which achieved a superior cost per outcome of $4.56 and 130 qualifying outcomes compared to ad_192's $8.73 CPA under completed test ab-test_394. Alternative ads and scopes such as ad_12 and ad_13 in Boston or Seattle were excluded as ineligible for today's specific allocation. With unallocated budget at $0.0, the proposed comparison outlines a future follow-up test keeping the approved CTA and creative elements fixed while exploring segment optimizations."
+  }
+}

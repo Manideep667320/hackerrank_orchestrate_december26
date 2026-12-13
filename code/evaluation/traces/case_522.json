@@ -1,0 +1,98 @@
+{
+  "case_id": "case_522",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "objective": "cost_per_outcome",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 3,
+    "pending_outcome_reports": 2,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_522",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "allocation_usd": 62
+      }
+    ],
+    "unallocated_budget_usd": 63.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_600"
+        },
+        "spend_usd": 81.98,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_522",
+        "detail": "Budget $125, objective cost_per_outcome, limit eligible_air_monarch_iv_return_rate <= 10.0%, as_of 2026-09-23."
+      },
+      {
+        "source_id": "scope_600",
+        "detail": "Eligible scope funded for ad_93 (cap $62.0)."
+      }
+    ],
+    "rationale": "We cannot commit the remaining $63.00 unallocated budget today because meeting the requirement of at least 8 confirmed outcomes before funding an unproven option is only satisfied by ad_93, which has already reached its cap of $62.00 and cannot take additional funds. Ad_92 remains unproven with pending outcomes (outcomes=None), so directing unallocated funds to it would violate the mandatory outcome threshold. Therefore, only the pre-allocated $62.00 is deployed to ad_93, leaving $63.00 unallocated."
+  }
+}

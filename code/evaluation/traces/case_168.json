@@ -1,0 +1,121 @@
+{
+  "case_id": "case_168",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-11",
+  "objective": "cost_per_outcome",
+  "budget_usd": 145.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_168",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "allocation_usd": 72
+      }
+    ],
+    "unallocated_budget_usd": 73.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 470.7,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.87,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_405"
+        },
+        "spend_usd": 235.35,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 23.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.22,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_404"
+        },
+        "spend_usd": 558.95,
+        "qualifying_outcomes": 60,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.32,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_168",
+        "detail": "Budget $145, objective cost_per_outcome, limit number_transfer_failure_rate <= 10.0%, as_of 2026-03-11."
+      },
+      {
+        "source_id": "scope_404",
+        "detail": "Eligible scope funded for ad_29 (cap $72.0)."
+      }
+    ],
+    "rationale": "We commit the remaining budget of $73.00 to ad_29 at scope_404, which has proven highly efficient with 60 outcomes at a $9.32 cost per outcome and a passing transfer failure rate of 7.55%. Ad_28 at scope_404 is excluded from further budget allocation because its settled count is zero outcomes from $470.7 of spend, and per the account note, a follow-up creative test for ad_28 is only recommended when the current cohort has a settled count of zero. Although ad_28 meets the secondary transfer failure limit of 7.87%, its lack of outcomes following a disappointing launch confirms no immediate budget expansion until a new creative brief is developed. The client's question did not ask for a new creative brief or a new A/B test proposal, so creative recommendations and proposed comparisons are omitted."
+  }
+}

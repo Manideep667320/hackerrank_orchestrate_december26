@@ -1,0 +1,158 @@
+{
+  "case_id": "case_172",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_172",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "spend_usd": 448.88,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_407"
+        },
+        "spend_usd": 224.44,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 28.05,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_406"
+        },
+        "spend_usd": 533.04,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 12.11,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "primary copy",
+        "reference": "Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "proposed_change": "Revise the primary copy to feature a direct call-to-action or incentive similar to peer benchmarks (e.g., highlighting government plug-in van grants or a more direct booking incentive like ad_76's 'Book a Kangoo E-Tech electric test drive with a participating Renault dealer').",
+        "reason": "ad_75 at scope_406 has a settled count of zero outcomes and a spend of 448.88 USD, meeting the account note condition for a follow-up creative test.",
+        "source_id": "ad_75"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_75 with original primary copy",
+          "B: ad_75 with revised primary copy focusing on direct dealer booking and incentive messaging"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "visual assets"
+        ],
+        "decision_rule": "Switch budget to the winning arm if cost-per-outcome meets target while maintaining dealer_no_show_rate <= 18.0%.",
+        "estimated_cost_usd": 78,
+        "available_for_test_usd": 78,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_172",
+        "detail": "Budget $155, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-22."
+      },
+      {
+        "source_id": "scope_406",
+        "detail": "Eligible scope funded for ad_76 (cap $77.0)."
+      },
+      {
+        "source_id": "ad_75",
+        "detail": "Creative evidence for ad_75."
+      }
+    ],
+    "rationale": "We are committing 77.0 USD to ad_76 at scope_406, which is performing efficiently at a cost per outcome of 12.11 USD and meeting the secondary dealer no-show limit of 15.93%. ad_75 at scope_406 is funded for a creative revision and follow-up test because its current cohort has a settled count of zero outcomes despite 448.88 USD in spend. The remaining unallocated budget of 78.0 USD perfectly funds the proposed creative test comparison for ad_75 within the decision deadline of 2026-04-26."
+  }
+}

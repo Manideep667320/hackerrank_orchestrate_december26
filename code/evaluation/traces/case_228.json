@@ -1,0 +1,182 @@
+{
+  "case_id": "case_228",
+  "campaign_id": "campaign_24",
+  "as_of": "2026-02-06",
+  "objective": "cost_per_outcome",
+  "budget_usd": 145.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 6
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_228",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_116",
+        "scope": {
+          "scope_id": "scope_1175"
+        },
+        "spend_usd": 541.75,
+        "qualifying_outcomes": 85,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_198",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 94,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 7.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_199",
+        "scope": {
+          "scope_id": "scope_1174"
+        },
+        "spend_usd": 801.9,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "post_publish_verification_failure_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_199",
+        "element": "video opening",
+        "reference": "00:00-00:01.7",
+        "proposed_change": "Lead with the initial group chat state transitioning to the shift scheduling prompt from video-segment_552 to capture early engagement.",
+        "reason": "The completed A/B test arm_02 (ad_199) outperformed arm_01 (ad_198) with a lower CPA of $7.42 and failure rate of 6.45%, and video segment analytics for ad_199 show strong initial engagement.",
+        "source_id": "video-segment_552"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_228",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_198; spend $802, 94 outcomes, CPA $8.53, post_publish_verification_failure_rate 7.35% [passed]); arm_02 (ad_199; spend $802, 108 outcomes, CPA $7.42, post_publish_verification_failure_rate 6.45% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Current winning creative ad_199 with standard group chat opening",
+          "B: Optimized roll-out creative focusing on the 00:00–00:01.7 introductory UI transition"
+        ],
+        "varied": [
+          "Opening video segment emphasis"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination",
+          "approved cue"
+        ],
+        "decision_rule": "Scale the winning arm if cost_per_outcome decreases while keeping post_publish_verification_failure_rate <= 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_228",
+        "detail": "Budget $145, objective cost_per_outcome, limit post_publish_verification_failure_rate <= 10.0%, as_of 2026-02-06."
+      },
+      {
+        "source_id": "scope_1174",
+        "detail": "Eligible scope funded for ad_199 (cap $145.0)."
+      },
+      {
+        "source_id": "ab-test_228",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "video-segment_550",
+        "detail": "Creative evidence for ad_198 (00:07–00:09)."
+      },
+      {
+        "source_id": "video-segment_552",
+        "detail": "Creative evidence for ad_199."
+      }
+    ],
+    "rationale": "Funding is allocated entirely to ad_199 ($145.0) in the Northeast region because it achieved a superior CPA of $7.42 and a lower verification failure rate of 6.45% compared to ad_198 in the completed test ab-test_228. Alternative ad_116 was excluded due to ineligibility in the Northeast region. With 0.0 unallocated budget, the proposed comparison utilizes existing asset variations to test opening sequence performance while holding all other parameters fixed."
+  }
+}

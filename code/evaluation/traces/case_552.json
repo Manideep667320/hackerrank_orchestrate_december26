@@ -1,0 +1,132 @@
+{
+  "case_id": "case_552",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-16",
+  "objective": "cost_per_outcome",
+  "budget_usd": 140.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_552",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1014"
+        },
+        "allocation_usd": 35
+      }
+    ],
+    "unallocated_budget_usd": 35.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "spend_usd": 1118.74,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1013"
+        },
+        "spend_usd": 1118.74,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.88,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1014"
+        },
+        "spend_usd": 1188.6,
+        "qualifying_outcomes": 84,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 14.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 1.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_552",
+        "detail": "Budget $140, objective cost_per_outcome, limit install_eligibility_rejection_rate <= 5.0%, as_of 2026-09-16."
+      },
+      {
+        "source_id": "scope_1013",
+        "detail": "Eligible scope funded for ad_63 (cap $70.0)."
+      },
+      {
+        "source_id": "scope_1014",
+        "detail": "Eligible scope funded for ad_64 (cap $35.0)."
+      }
+    ],
+    "rationale": "We have funded ad_63 with $70 in scope_1013 and ad_64 with $35 in scope_1014 according to the fixed deterministic allocations, leveraging the remaining available room in each approved market where delivery-level results meet our efficiency and rejection rate thresholds. Ad_64 at scope_1013 was excluded because its cost per outcome ($8.88) is higher than ad_63 ($5.33) in the same scope, and total deterministic allocations exhausted the available budget of $140.0 leaving $35.0 unallocated."
+  }
+}

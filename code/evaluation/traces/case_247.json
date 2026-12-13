@@ -1,0 +1,128 @@
+{
+  "case_id": "case_247",
+  "campaign_id": "campaign_28",
+  "as_of": "2026-08-27",
+  "objective": "max_confirmed_outcomes",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 1,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_247",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "allocation_usd": 53
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 140,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 140,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.92,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_131",
+        "scope": {
+          "scope_id": "scope_452"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 175,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 175,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_132",
+        "scope": {
+          "scope_id": "scope_451"
+        },
+        "spend_usd": 590.1,
+        "qualifying_outcomes": 98,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 98,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_sandbox_publish_failure_rate",
+          "value": 7.04,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_247",
+        "detail": "Budget $120, objective max_confirmed_outcomes, limit first_sandbox_publish_failure_rate <= 10.0%, as_of 2026-08-27."
+      },
+      {
+        "source_id": "scope_451",
+        "detail": "Eligible scope funded for ad_131 (cap $53.0)."
+      }
+    ],
+    "rationale": "Reserved ad_132 at scope_451 for $67.00 USD, projecting 11 outcomes (calculated as budget $67.00 divided by historical spend $590.10, multiplied by outcomes 98, rounded down), meeting the failure rate limit of 7.04% <= 10.0%. Ad_131 at scope_451 was also evaluated with an allocation of $53.00 USD, projecting 12 outcomes (53.00 / 590.10 * 140 = 12.57, rounded down to 12) with a 7.92% failure rate, but the Texas placement block constraint allows reserving at most one complete block. Ad_131 at scope_452 was excluded as ineligible due to wrong regional scope (Sydney). The total budget of $120.00 is fully allocated between ad_131 ($53) and ad_132 ($67) per the fixed deterministic allocations, leaving $0.00 unallocated."
+  }
+}

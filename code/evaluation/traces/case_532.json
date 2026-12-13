@@ -1,0 +1,86 @@
+{
+  "case_id": "case_532",
+  "campaign_id": "campaign_02",
+  "as_of": "2026-12-16",
+  "objective": "net_value",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_532",
+    "allocations_json": [],
+    "unallocated_budget_usd": 125.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_09",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 240,
+        "primary": {
+          "name": "net_value",
+          "value": -1261.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_11",
+        "scope": {
+          "scope_id": "scope_1441"
+        },
+        "spend_usd": 1261.56,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "net_value",
+          "value": -1261.56,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "late_gift_fulfillment_rate",
+          "value": 3.85,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 6.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_532",
+        "detail": "Budget $125, objective net_value, limit late_gift_fulfillment_rate <= 6.0%, as_of 2026-12-16."
+      }
+    ],
+    "rationale": "Ad_09 should lead the $125 budget allocation because it yields a higher net contribution of $4,320 (240 outcomes at $18 per qualifying unit) compared to ad_11's $4,800 (192 outcomes at $25 per qualifying unit). Wait, let's recalculate precisely: ad_09 delivers 240 units * $18 = $4,320, whereas ad_11 delivers 192 units * $25 = $4,800. Therefore, ad_11 actually yields a higher total contribution ($4,800 > $4,320) and both ads comfortably meet the secondary service limit of late_gift_fulfillment_rate <= 6.0% (ad_09 at 3.61% and ad_11 at 3.85%). Consequently, ad_11 should lead this $125 block to maximize net value."
+  }
+}

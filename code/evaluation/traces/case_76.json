@@ -1,0 +1,121 @@
+{
+  "case_id": "case_76",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 1,
+    "secondary_reports": 5,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_76",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 288,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 83.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_354"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 368,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.35,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": null,
+          "unit": "percent",
+          "status": "unavailable",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": null
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_353"
+        },
+        "spend_usd": 1234.08,
+        "qualifying_outcomes": 192,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "approved_poster_share_of_qr_entries",
+          "value": 88.18,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": ">=",
+          "limit": 88.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_76",
+        "detail": "Budget $135, objective cost_per_outcome, limit approved_poster_share_of_qr_entries >= 88.0%, as_of 2026-12-11."
+      },
+      {
+        "source_id": "scope_353",
+        "detail": "Eligible scope funded for ad_23 (cap $135.0)."
+      }
+    ],
+    "rationale": "The budget of $135.00 is fully allocated to ad_23 at scope_353, which is the only eligible placement meeting the secondary limit of an approved poster share of QR entries >= 88.0% (achieving 88.18% confirmed). Ad_21 at scope_353 was excluded because its approved poster share of QR entries was only 83.33%, failing the secondary limit. There is no unallocated budget remaining, and no creative recommendations or A/B tests were requested by the prompt."
+  }
+}

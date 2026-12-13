@@ -1,0 +1,142 @@
+{
+  "case_id": "case_416",
+  "campaign_id": "campaign_23",
+  "as_of": "2026-10-21",
+  "objective": "cost_per_outcome",
+  "budget_usd": 140.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_416",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "allocation_usd": 80
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "allocation_usd": 60
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_107",
+        "scope": {
+          "scope_id": "scope_1429"
+        },
+        "spend_usd": 361.72,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.62,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_108",
+        "scope": {
+          "scope_id": "scope_1430"
+        },
+        "spend_usd": 361.72,
+        "qualifying_outcomes": 76,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.76,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "live_mode_misrouting_rate",
+          "value": 0.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 2.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "new creative",
+        "reference": "draft creative question: 'should test mode be shown before the first payment interaction?'",
+        "proposed_change": "Develop a new creative variant addressing whether test mode should be shown before the first payment interaction, explicitly highlighting the pre-payment test mode workflow.",
+        "reason": "Directly answers the draft creative question regarding test mode visibility before the first payment interaction to support first completed assigned test-mode checkouts.",
+        "source_id": "ad_107"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_107 focusing on standard Payment Link workflow with test mode demonstration",
+          "B: New creative variant featuring test mode shown before the first payment interaction"
+        ],
+        "varied": [
+          "test mode visibility timing relative to the first payment interaction"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "budget cap"
+        ],
+        "decision_rule": "Switch to the variant with the lower cost per outcome while maintaining live_mode_misrouting_rate <= 2.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_416",
+        "detail": "Budget $140, objective cost_per_outcome, limit live_mode_misrouting_rate <= 2.0%, as_of 2026-10-21."
+      },
+      {
+        "source_id": "scope_1429",
+        "detail": "Eligible scope funded for ad_107 (cap $80.0)."
+      },
+      {
+        "source_id": "scope_1430",
+        "detail": "Eligible scope funded for ad_108 (cap $60.0)."
+      },
+      {
+        "source_id": "ad_107",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "The client has $140 remaining, fully allocated into ad_107 ($80) and ad_108 ($60) based on their verified caps, leaving $0 unallocated. Both variants successfully meet the live mode misrouting rate limit of <= 2.0% (both are at 0.0%). To support the draft creative question regarding whether test mode should be shown before the first payment interaction, a new creative brief has been recommended and a future comparison structured without altering the fixed allocations."
+  }
+}

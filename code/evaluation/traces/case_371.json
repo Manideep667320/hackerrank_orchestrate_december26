@@ -1,0 +1,134 @@
+{
+  "case_id": "case_371",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-26",
+  "objective": "cost_per_outcome",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_371",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 120,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.01,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.29,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1261"
+        },
+        "spend_usd": 600.88,
+        "qualifying_outcomes": 88,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 14.06,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_1262"
+        },
+        "spend_usd": 707.68,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 15.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_75",
+        "element": "primary copy",
+        "reference": "Ford Pro UK peer ad ad_77 copy: \"Take the road less paved. Experience a 72-hour test drive in the Ranger Plug-In Hybrid.\"",
+        "proposed_change": "Incorporate a strong engagement or duration-based hook inspired by Ford Pro UK, such as highlighting a dedicated trial window or structured evaluation period.",
+        "reason": "Ford Pro UK effectively drives commercial engagement by emphasizing a distinct trial experience, which can be adapted to set an engagement target for the next creative test.",
+        "source_id": "ad_77"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_371",
+        "detail": "Budget $155, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-26."
+      },
+      {
+        "source_id": "scope_1261",
+        "detail": "Eligible scope funded for ad_75 (cap $155.0)."
+      },
+      {
+        "source_id": "ad_77",
+        "detail": "Creative evidence for ad_75."
+      }
+    ],
+    "rationale": "Under delivery_2211, spend of $155.0 is fully allocated to ad_75 at scope_1261 because it meets the dealer no-show rate limit of 18.0% (at 14.29%) and delivers efficient cost-per-outcome ($5.01). Alternative ad_76 at scope_1261 is excluded due to a higher cost-per-outcome ($6.83), and ad_76 at scope_1262 is ineligible. We can use Ford Pro UK's copy style from ad_77 to set an engagement target for future creative tests while maintaining the remaining budget at zero."
+  }
+}

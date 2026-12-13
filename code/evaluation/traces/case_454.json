@@ -1,0 +1,162 @@
+{
+  "case_id": "case_454",
+  "campaign_id": "campaign_08",
+  "as_of": "2026-11-06",
+  "objective": "cost_per_outcome",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_454",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_214",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 191,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.68,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 4.76,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_215",
+        "scope": {
+          "scope_id": "scope_1299"
+        },
+        "spend_usd": 703.52,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.24,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 5.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_40",
+        "scope": {
+          "scope_id": "scope_1300"
+        },
+        "spend_usd": 982.08,
+        "qualifying_outcomes": 171,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.74,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_estimate_rate",
+          "value": 6.12,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_454",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the served ad catalog and export to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_215; spend $704, 217 outcomes, CPA $3.24, invalid_estimate_rate 5.97% [passed]); arm_02 (ad_214; spend $704, 191 outcomes, CPA $3.68, invalid_estimate_rate 4.76% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_215 featuring silver smartphones visual media, copy 'Check your current phone model and condition for an eligible trade-in estimate.', and CTA 'Check trade-in value'",
+          "Variant: New creative brief testing a single isolated variation while holding copy, CTA, placement, audience, and offer fixed"
+        ],
+        "varied": [
+          "creative background or surface detail"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination",
+          "cue"
+        ],
+        "decision_rule": "Switch to the variant if it achieves a lower cost per outcome while maintaining an invalid_estimate_rate <= 8.0%.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_454",
+        "detail": "Budget $155, objective cost_per_outcome, limit invalid_estimate_rate <= 8.0%, as_of 2026-11-06."
+      },
+      {
+        "source_id": "scope_1299",
+        "detail": "Eligible scope funded for ad_215 (cap $155.0)."
+      },
+      {
+        "source_id": "ab-test_454",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      }
+    ],
+    "rationale": "Ad variant ad_215 is funded for rollout today because it delivered the best performance in completed test ab-test_454 with a confirmed CPA of $3.24 and an invalid estimate rate of 5.97%, meeting the secondary limit of <= 8.0%. Ad_214 was excluded due to a higher CPA of $3.68, and ad_40 was ineligible due to being in New York rather than California. A follow-up A/B test is proposed on the rollout-ready creative ad_215 to further optimize performance while keeping the audience, placement, offer, destination, and CTA fixed."
+  }
+}

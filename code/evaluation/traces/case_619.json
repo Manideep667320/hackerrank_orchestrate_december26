@@ -1,0 +1,98 @@
+{
+  "case_id": "case_619",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-01",
+  "objective": "cost_per_outcome",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 3,
+    "pending_outcome_reports": 2,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_619",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 80.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_81",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.89,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_82",
+        "scope": {
+          "scope_id": "scope_647"
+        },
+        "spend_usd": 106.89,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.91,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.53,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_619",
+        "detail": "Budget $160, objective cost_per_outcome, limit substitution_rate <= 10.0%, as_of 2026-07-01."
+      },
+      {
+        "source_id": "scope_647",
+        "detail": "Eligible scope funded for ad_82 (cap $80.0)."
+      }
+    ],
+    "rationale": "We fund ad_82 with the remaining $80.00 unallocated budget because it is a proven option with 12 confirmed outcomes (exceeding the requirement of at least 10 confirmed outcomes) and a strong cost per outcome of $8.91 while meeting the secondary substitution rate limit of 7.53% <= 10.0%. Ad_81 is excluded for further funding because its outcomes are pending and it lacks the required 10 confirmed outcomes before funding an unproven option. No additional creative recommendations or A/B tests were requested."
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "case_id": "case_82",
+  "campaign_id": "campaign_29",
+  "as_of": "2026-10-06",
+  "objective": "cost_per_outcome",
+  "budget_usd": 125.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_82",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "allocation_usd": 72
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "allocation_usd": 53
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_135",
+        "scope": {
+          "scope_id": "scope_1381"
+        },
+        "spend_usd": 407.45,
+        "qualifying_outcomes": 80,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_136",
+        "scope": {
+          "scope_id": "scope_1382"
+        },
+        "spend_usd": 407.45,
+        "qualifying_outcomes": 50,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_exercise_test_failure_rate",
+          "value": 10.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "new creative",
+        "reference": "should the ad show a passing test result before the demo preview?",
+        "proposed_change": "Draft a new creative variant that explicitly shows a passing test result before the demo preview, directly addressing the draft creative question.",
+        "reason": "This directly tests whether leading with a passing test result improves engagement and first-exercise test success for developers setting up the assigned Cursor starter repo.",
+        "source_id": "ad_136"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_136 showing the current demo preview first",
+          "B: new creative variant showing a passing test result before the demo preview"
+        ],
+        "varied": [
+          "video opening sequence (showing a passing test result before the demo preview)"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "budget"
+        ],
+        "decision_rule": "Select the variant with the lower cost per outcome while maintaining first_exercise_test_failure_rate <= 12.0%.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_82",
+        "detail": "Budget $125, objective cost_per_outcome, limit first_exercise_test_failure_rate <= 12.0%, as_of 2026-10-06."
+      },
+      {
+        "source_id": "scope_1381",
+        "detail": "Eligible scope funded for ad_135 (cap $72.0)."
+      },
+      {
+        "source_id": "scope_1382",
+        "detail": "Eligible scope funded for ad_136 (cap $53.0)."
+      },
+      {
+        "source_id": "ad_136",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "The client has $125 left, which is fully allocated across ad_135 ($72) and ad_136 ($53) with $0 unallocated budget remaining, meaning $0 from the current budget can directly roll into next week's budget for supporting first submitted reviews. Both ad_135 and ad_136 are eligible and meet the secondary limit with failure rates of 9.09% and 10.47% respectively. The draft creative question regarding showing a passing test result before the demo preview is addressed via a proposed creative comparison for future testing."
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "case_id": "case_176",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-28",
+  "objective": "cost_per_outcome",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_176",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1154"
+        },
+        "spend_usd": 1205.36,
+        "qualifying_outcomes": 143,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 8.43,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_1155"
+        },
+        "spend_usd": 1419.6,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "new creative",
+        "reference": "ad_44 (Google Pixel): copy=\"Your inner circle just got brighter. HiLight now glows with Google Messages and @WhatsApp 🔦\"",
+        "proposed_change": "Incorporate a bright, highlighted messaging or engagement feature inspired by Google Pixel's peer ad to set an engagement target for the next creative test.",
+        "reason": "Using Google Pixel's peer ad approach of focusing on vibrant messaging features (Google Messages and WhatsApp) allows us to set an engagement target for the next creative test while maintaining our core switcher audience focus.",
+        "source_id": "ad_44"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_41 with therapy room opening and group chat conversation carryover",
+          "B: new creative variant incorporating Google Pixel inspired engagement and messaging features"
+        ],
+        "varied": [
+          "creative messaging and visual hook"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "region"
+        ],
+        "decision_rule": "Select variant with lower cost per outcome while keeping eligible_fold8_return_rate <= 10.0%",
+        "estimated_cost_usd": 160,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_176",
+        "detail": "Budget $160, objective cost_per_outcome, limit eligible_fold8_return_rate <= 10.0%, as_of 2026-03-28."
+      },
+      {
+        "source_id": "scope_1154",
+        "detail": "Eligible scope funded for ad_41 (cap $160.0)."
+      },
+      {
+        "source_id": "ad_44",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "We fund ad_41 at scope_1154 with a 160.0 USD budget because it delivers an efficient cost per outcome of 6.18 USD and a compliant return rate of 7.69%, meeting all secondary limits under delivery_2064. Alternative ad_42 at scope_1154 was excluded due to a higher cost per outcome of 8.43 USD, and scope_1155 was excluded as ineligible. Based on the peer ad_44 from Google Pixel, we can introduce a new creative brief targeting engagement. The test fits the allocated budget and decision deadline of 2026-03-31."
+  }
+}

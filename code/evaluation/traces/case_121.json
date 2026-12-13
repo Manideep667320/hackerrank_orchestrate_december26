@@ -1,0 +1,169 @@
+{
+  "case_id": "case_121",
+  "campaign_id": "campaign_20",
+  "as_of": "2026-09-23",
+  "objective": "cost_per_outcome",
+  "budget_usd": 184.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_121",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "allocation_usd": 52
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "allocation_usd": 70
+      }
+    ],
+    "unallocated_budget_usd": 62.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 26,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 7.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_319"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 33,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 13.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_93",
+        "scope": {
+          "scope_id": "scope_320"
+        },
+        "spend_usd": 92.0,
+        "qualifying_outcomes": 19,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_air_monarch_iv_return_rate",
+          "value": 8.16,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_92",
+        "element": "primary copy",
+        "reference": "A trainer for days on and off the field. See available sizes for the Nike Air Monarch IV.",
+        "proposed_change": "Incorporate size availability and sizing cues earlier into the primary copy for ad_92, aligning with the brief to give buyers a size cue earlier to reduce returns.",
+        "reason": "Ad 92 meets the return rate limit (7.55% <= 10.0%) and is approved for rollout in California, and enhancing its early size cues supports the objective of keeping first purchases sold past the return window.",
+        "source_id": "ad_92"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: ad_92 with standard copy in California",
+          "Arm B: ad_92 variant with earlier size cues in California"
+        ],
+        "varied": [
+          "primary copy early sizing cue placement"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "region"
+        ],
+        "decision_rule": "Switch to Arm B if it achieves a lower cost per outcome and maintains an eligible Air Monarch IV return rate <= 10.0% compared to Arm A.",
+        "estimated_cost_usd": 60,
+        "available_for_test_usd": 62,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_121",
+        "detail": "Budget $184, objective cost_per_outcome, limit eligible_air_monarch_iv_return_rate <= 10.0%, as_of 2026-09-23."
+      },
+      {
+        "source_id": "scope_319",
+        "detail": "Eligible scope funded for ad_92 (cap $52.0)."
+      },
+      {
+        "source_id": "scope_320",
+        "detail": "Eligible scope funded for ad_93 (cap $70.0)."
+      },
+      {
+        "source_id": "ad_92",
+        "detail": "Creative evidence for ad_92."
+      }
+    ],
+    "rationale": "Rollout placements in California (ad_92 at $52) and New York (ad_93 at $70) are fully funded up to their applicable caps using mature evidence, as both meet the secondary limit of an eligible Air Monarch IV return rate <= 10.0%. Ad_93 in California was excluded because its return rate of 13.11% violates the 10.0% ceiling. The remaining unallocated budget of $62.00 fully supports the proposed California test slot ($60.00 estimated cost including two arms at $27 each plus a $6 setup fee), meeting both the minimum media requirements and the decision deadline of 2026-09-26."
+  }
+}

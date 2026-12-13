@@ -1,0 +1,142 @@
+{
+  "case_id": "case_333",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-19",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_333",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "allocation_usd": 85
+      },
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "allocation_usd": 65
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1414"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 100,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.78,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 9.09,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1413"
+        },
+        "spend_usd": 677.65,
+        "qualifying_outcomes": 130,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "new creative",
+        "reference": "would showing the correct parlour name first reduce location errors?",
+        "proposed_change": "Brief a new creative variant that places the correct parlour name first in the opening copy or visual layout to test if it reduces location errors.",
+        "reason": "The client explicitly asked whether showing the correct parlour name first would reduce location errors, which directly addresses minimizing invalid campaign code rates and location friction.",
+        "source_id": "ad_72"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Standard opening highlighting general proximity and regional copy",
+          "B: Variant showing the correct parlour name first in the opening asset"
+        ],
+        "varied": [
+          "parlour name placement order"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA"
+        ],
+        "decision_rule": "Select the variant that achieves a lower invalid_campaign_code_rate while maintaining or improving cost_per_outcome by the decision deadline of 2026-05-21.",
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_333",
+        "detail": "Budget $150, objective cost_per_outcome, limit invalid_campaign_code_rate <= 10.0%, as_of 2026-05-19."
+      },
+      {
+        "source_id": "scope_1413",
+        "detail": "Eligible scope funded for ad_72 (cap $85.0)."
+      },
+      {
+        "source_id": "scope_1414",
+        "detail": "Eligible scope funded for ad_71 (cap $65.0)."
+      },
+      {
+        "source_id": "ad_72",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "With $0.0 unallocated from the current $150 budget (allocated $85 to ad_72 and $65 to ad_71 under the adjusted $135 shared cap context), zero dollars can directly roll into next week's budget from unallocated funds. Both active ads meet the secondary limit of invalid_campaign_code_rate <= 10.0% (ad_71 at 9.09% and ad_72 at 8.0%). The proposed comparison addresses the draft creative question regarding parlour name ordering to test and reduce location errors once approval is granted."
+  }
+}

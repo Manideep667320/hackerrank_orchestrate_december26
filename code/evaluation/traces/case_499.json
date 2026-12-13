@@ -1,0 +1,98 @@
+{
+  "case_id": "case_499",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-25",
+  "objective": "cost_per_outcome",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_499",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_41",
+        "scope": {
+          "scope_id": "scope_970"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 273,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_42",
+        "scope": {
+          "scope_id": "scope_971"
+        },
+        "spend_usd": 1212.64,
+        "qualifying_outcomes": 195,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.22,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 4.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_499",
+        "detail": "Budget $160, objective cost_per_outcome, limit eligible_fold8_return_rate <= 10.0%, as_of 2026-03-25."
+      },
+      {
+        "source_id": "scope_970",
+        "detail": "Eligible scope funded for ad_41 (cap $160.0)."
+      }
+    ],
+    "rationale": "For case_499, the fixed deterministic allocation assigns all $160.0 of the budget to ad_41 at scope_970, which meets the efficiency and return rate criteria (eligible_fold8_return_rate of 7.94% is well below the 10.0% limit). Alternative ad_42 at scope_971 was excluded because the budget is fully exhausted by ad_41, leaving unallocated_budget_usd at 0.0. The question exclusively asks about additional spend capacity rather than creative edits or future A/B tests, so creative_recommendations is empty and proposed_comparison is null."
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "case_id": "case_332",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-19",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_332",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_1411"
+        },
+        "spend_usd": 464.12,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.83,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 3.03,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_1412"
+        },
+        "spend_usd": 464.12,
+        "qualifying_outcomes": 72,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.45,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 5.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "new creative",
+        "reference": "ad_47 primary copy: 'Sizing your next AI deployment? Download the NVIDIA DGX guide to explore cost and capacity considerations for your infrastructure team.'",
+        "proposed_change": "Develop a new variant addressing the draft creative question: 'should the sizing guide show its audience more explicitly?' Include visual elements or explicit mentions of the target audience (data center planners comparing power and rack requirements) in the creative.",
+        "reason": "The client explicitly raised the draft creative question regarding whether the sizing guide should show its audience more explicitly, and the test is currently awaiting approval.",
+        "source_id": "ad_47"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_47 current sizing guide visual and copy focusing on cost and capacity considerations",
+          "B: New draft creative variant showing the target audience more explicitly as requested in the draft creative question"
+        ],
+        "varied": [
+          "visual and copy explicitness regarding the target audience"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA"
+        ],
+        "decision_rule": "Switch to the variant with the lower cost per confirmed unique AI factory guide download while maintaining a failed_guide_delivery_rate <= 8.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_332",
+        "detail": "Budget $120, objective cost_per_outcome, limit failed_guide_delivery_rate <= 8.0%, as_of 2026-08-19."
+      },
+      {
+        "source_id": "scope_1411",
+        "detail": "Eligible scope funded for ad_46 (cap $70.0)."
+      },
+      {
+        "source_id": "scope_1412",
+        "detail": "Eligible scope funded for ad_47 (cap $50.0)."
+      },
+      {
+        "source_id": "ad_47",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "The client has $120 left in total budget, with $0.0 unallocated because the deterministic allocations fully assign the remaining funds across ad_46 ($70) and ad_47 ($50) to support unique confirmed AI factory guide downloads while meeting the failed guide delivery rate limit of 8.0%. Consequently, $0.0 can go into next week's budget from the current allocation pool. To address the draft creative question regarding whether the sizing guide should show its audience more explicitly, a new creative brief has been recommended and structured into a proposed comparison awaiting approval."
+  }
+}

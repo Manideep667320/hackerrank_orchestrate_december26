@@ -1,0 +1,121 @@
+{
+  "case_id": "case_63",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-13",
+  "objective": "max_confirmed_outcomes",
+  "budget_usd": 145.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_63",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "allocation_usd": 131
+      }
+    ],
+    "unallocated_budget_usd": 14.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 136,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 136,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_346"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 108,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.26,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_345"
+        },
+        "spend_usd": 414.16,
+        "qualifying_outcomes": 64,
+        "primary": {
+          "name": "max_confirmed_outcomes",
+          "value": 64,
+          "unit": "count",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_63",
+        "detail": "Budget $145, objective max_confirmed_outcomes, limit number_transfer_failure_rate <= 10.0%, as_of 2026-03-13."
+      },
+      {
+        "source_id": "scope_345",
+        "detail": "Eligible scope funded for ad_28 (cap $131.0)."
+      }
+    ],
+    "rationale": "Ad 28 in Dallas-Fort Worth (scope_345) is selected with an allocation of $131.0, generating a projected count of 43 completed four-line households after rounding down ((131.0 / 414.16) * 136 = 43.01). Ad 29 in Dallas-Fort Worth is excluded because its quoted budget cap is $62.0, which would yield only 9 outcomes ((62.0 / 414.16) * 64 = 9.58, rounded down to 9), significantly underperforming compared to Ad 28's block quote. Both eligible placements meet the transfer-failure ceiling of <= 10.0% (Ad 28 at 7.69% and Ad 29 at 7.46%). The remaining $14.0 is left unallocated as the single available block for Ad 28 consumes $131.0 of the $145.0 total budget."
+  }
+}

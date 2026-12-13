@@ -1,0 +1,109 @@
+{
+  "case_id": "case_518",
+  "campaign_id": "campaign_27",
+  "as_of": "2026-05-07",
+  "objective": "net_value",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_518",
+    "allocations_json": [],
+    "unallocated_budget_usd": 160.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 322,
+        "primary": {
+          "name": "net_value",
+          "value": -855.54,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_127",
+        "scope": {
+          "scope_id": "scope_595"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 231,
+        "primary": {
+          "name": "net_value",
+          "value": -791.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.02,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_128",
+        "scope": {
+          "scope_id": "scope_594"
+        },
+        "spend_usd": 630.14,
+        "qualifying_outcomes": 154,
+        "primary": {
+          "name": "net_value",
+          "value": -737.94,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "featured_bar_substitution_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_518",
+        "detail": "Budget $160, objective net_value, limit featured_bar_substitution_rate <= 10.0%, as_of 2026-05-07."
+      }
+    ],
+    "rationale": "Neither Northeast Creme Bar placement offers a positive net contribution given the budget of $160.0 and historical efficiency metrics, resulting in the entire budget remaining unallocated. Ad_127 at scope_594 and Ad_128 at scope_594 both meet the secondary limit for featured bar substitution rate (7.69% and 7.46% respectively, below the 10.0% ceiling), but their net values are negative. Ad_127 at scope_595 is excluded due to being outside the Northeast region."
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "case_id": "case_134",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-12",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_134",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_148",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_148",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "spend_usd": 506.16,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.37,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 6.54,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_142"
+        },
+        "spend_usd": 506.16,
+        "qualifying_outcomes": 66,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.27,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_143"
+        },
+        "spend_usd": 430.2,
+        "qualifying_outcomes": 180,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.39,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 7.23,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_23",
+        "element": "primary copy and CTA",
+        "reference": "Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”.",
+        "proposed_change": "Apply the successful creative edit from ad_148 (adding an action-oriented opening line and updating the CTA to \"See Details\") to ad_23, which currently uses the older copy and \"Learn More\" CTA.",
+        "reason": "The A/B test (ab-test_134) proved that adding an opening line and changing the CTA to \"See Details\" significantly improved performance, reducing CPA from $7.67 to $3.37 while keeping the rejected claim rate within the required limit (6.54%). Applying this change to ad_23 in the West Midlands allows us to repeat this success in a new region.",
+        "source_id": "ad_148"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_134",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Cadbury control in Greater London. The caption opens with “What if you could send a free gift, in secret, to someone special? Look out for a poster near you…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy. The CTA changed from “Learn More” to “See Details”."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, and total arm spend. The Cadbury control ran on Facebook feed in Greater London on 2026-11-25."
+        ],
+        "finding": "arm_01 (ad_21; spend $506, 66 outcomes, CPA $7.67, rejected_eligible_area_claim_rate 7.27% [passed]); arm_02 (ad_148; spend $506, 150 outcomes, CPA $3.37, rejected_eligible_area_claim_rate 6.54% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_134",
+        "detail": "Budget $135, objective cost_per_outcome, limit rejected_eligible_area_claim_rate <= 8.0%, as_of 2026-12-12."
+      },
+      {
+        "source_id": "scope_142",
+        "detail": "Eligible scope funded for ad_148 (cap $135.0)."
+      },
+      {
+        "source_id": "ab-test_134",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_148",
+        "detail": "Creative evidence for ad_23."
+      }
+    ],
+    "rationale": "Ad_148 is fully funded with the $135.0 budget allocation as it successfully meets the secondary limit of a rejected eligible area claim rate <= 8.0% with a confirmed CPA of $3.37. Ad_21 is excluded from additional allocation as it represents the underperforming control arm (ad_21 / arm_01 with a $7.67 CPA), while ad_23 is currently ineligible for immediate spend but represents the primary expansion target for repeating the winning creative edit. With unallocated budget at $0.0, no further tests are proposed, and the creative recommendation outlines exactly where and how to repeat the proven edit."
+  }
+}

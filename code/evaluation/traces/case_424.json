@@ -1,0 +1,154 @@
+{
+  "case_id": "case_424",
+  "campaign_id": "campaign_10",
+  "as_of": "2026-08-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_424",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.04,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_46",
+        "scope": {
+          "scope_id": "scope_165"
+        },
+        "spend_usd": 544.24,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 10.47,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_47",
+        "scope": {
+          "scope_id": "scope_166"
+        },
+        "spend_usd": 462.6,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "failed_guide_delivery_rate",
+          "value": 7.07,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_157",
+        "element": "primary copy",
+        "reference": "Start here if you are planning AI factory infrastructure.\nPlanning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure choices you’ll need to make.",
+        "proposed_change": "Retain the high-performing opening line 'Start here if you are planning AI factory infrastructure.' paired with the existing NVIDIA DGX guide body copy and 'Learn more' CTA.",
+        "reason": "The A/B test (ab-test_424) proves that adding this specific opening line to the existing ad copy successfully lowered the cost per confirmed outcome from $10.47 (ad_46) to $5.04 (ad_157) while keeping the failed guide delivery rate within the required limit (7.07%).",
+        "source_id": "ad_157"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_424",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the NVIDIA control in Northeast. The caption opens with “Planning an AI factory? Read the NVIDIA DGX guide for an overview of the systems and infrastructure…” The button reads “Learn more”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The NVIDIA control ran on Facebook feed in Northeast on 2026-03-28."
+        ],
+        "finding": "arm_01 (ad_46; spend $544, 52 outcomes, CPA $10.47, failed_guide_delivery_rate 7.14% [passed]); arm_02 (ad_157; spend $544, 108 outcomes, CPA $5.04, failed_guide_delivery_rate 7.07% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_424",
+        "detail": "Budget $120, objective cost_per_outcome, limit failed_guide_delivery_rate <= 8.0%, as_of 2026-08-22."
+      },
+      {
+        "source_id": "scope_165",
+        "detail": "Eligible scope funded for ad_157 (cap $120.0)."
+      },
+      {
+        "source_id": "ab-test_424",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_157",
+        "detail": "Creative evidence for ad_157."
+      }
+    ],
+    "rationale": "Under campaign_10, the entire budget of $120.00 is allocated to ad_157 at scope_165, which successfully meets the secondary limit with a confirmed cost per outcome of $5.04 and a failed guide delivery rate of 7.07%. Alternative ad_46 is excluded due to a higher CPA of $10.47, and ad_47 is ineligible due to being out-of-scope (West Coast). The single creative edit adding the opening line 'Start here if you are planning AI factory infrastructure.' is credited for improving unique confirmed AI factory guide downloads and should be retained and repeated where applicable in the Northeast region."
+  }
+}

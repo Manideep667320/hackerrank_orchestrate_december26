@@ -1,0 +1,134 @@
+{
+  "case_id": "case_109",
+  "campaign_id": "campaign_13",
+  "as_of": "2026-04-07",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_109",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 271.52,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.32,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_58",
+        "scope": {
+          "scope_id": "scope_367"
+        },
+        "spend_usd": 135.76,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 16.97,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 8.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_61",
+        "scope": {
+          "scope_id": "scope_366"
+        },
+        "spend_usd": 322.44,
+        "qualifying_outcomes": 44,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "two_channel_publication_failure_rate",
+          "value": 10.11,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_58",
+        "element": "primary copy",
+        "reference": "Schedule a test post\nOpen on the calendar",
+        "proposed_change": "Incorporate additional preview depth and checklist elements from ad_61 such as 'Open on the scheduled post preview' and 'Scheduling checklist' to address the settled count of zero.",
+        "reason": "Account notes explicitly recommend a follow-up creative test for ad_58 only if the current cohort has a settled count of zero, and ad_58 currently has 0 outcomes at scope_366.",
+        "source_id": "ad_58"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_109",
+        "detail": "Budget $135, objective cost_per_outcome, limit two_channel_publication_failure_rate <= 12.0%, as_of 2026-04-07."
+      },
+      {
+        "source_id": "scope_366",
+        "detail": "Eligible scope funded for ad_61 (cap $67.0)."
+      },
+      {
+        "source_id": "ad_58",
+        "detail": "Creative evidence for ad_58."
+      }
+    ],
+    "rationale": "Ad_61 is funded with $67.00 under scope_366 to continue capturing strong performance at a cost per outcome of $7.33, while keeping the two-channel publication failure rate at 10.11% (well below the 12.0% limit). Ad_58 at scope_366 is excluded from immediate scaling due to a settled count of zero outcomes, triggering the account note recommendation for a creative revision. The remaining $68.00 remains unallocated pending further performance evaluation before the 2026-04-10 deadline."
+  }
+}

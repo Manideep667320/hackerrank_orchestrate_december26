@@ -1,0 +1,128 @@
+{
+  "case_id": "case_500",
+  "campaign_id": "campaign_30",
+  "as_of": "2026-11-11",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_500",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "allocation_usd": 75
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "allocation_usd": 55
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_139",
+        "scope": {
+          "scope_id": "scope_1435"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 168,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.21,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 9.15,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_140",
+        "scope": {
+          "scope_id": "scope_1436"
+        },
+        "spend_usd": 875.84,
+        "qualifying_outcomes": 126,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.95,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "workflow_verification_failure_rate",
+          "value": 8.93,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 12.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_140 copy 'Install the GitHub Copilot app, open the assigned workflow in your practice organization, and verify its output.'",
+          "B: ad_140 variant with a result verification cue added to improve completed practice runs"
+        ],
+        "varied": [
+          "result verification cue"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA"
+        ],
+        "decision_rule": "Select the variant that achieves a lower cost per outcome while maintaining a workflow verification failure rate <= 12.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_500",
+        "detail": "Budget $130, objective cost_per_outcome, limit workflow_verification_failure_rate <= 12.0%, as_of 2026-11-11."
+      },
+      {
+        "source_id": "scope_1435",
+        "detail": "Eligible scope funded for ad_139 (cap $75.0)."
+      },
+      {
+        "source_id": "scope_1436",
+        "detail": "Eligible scope funded for ad_140 (cap $55.0)."
+      }
+    ],
+    "rationale": "The client's remaining budget of $130 is fully allocated across ad_139 ($75 to scope_1435 in the Northeast) and ad_140 ($55 to scope_1436 on the West Coast), leaving an unallocated budget of $0.0 for next week. Both active placements meet the secondary limit with verification failure rates well below 12.0% (9.15% and 8.93% respectively). To address the draft creative question regarding whether a result verification cue improves completed practice runs, a comparison testing this element should be deployed once additional budget becomes available."
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "case_id": "case_317",
+  "campaign_id": "campaign_06",
+  "as_of": "2026-03-14",
+  "objective": "cost_per_outcome",
+  "budget_usd": 145.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_317",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "allocation_usd": 145
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_28",
+        "scope": {
+          "scope_id": "scope_148"
+        },
+        "spend_usd": 475.56,
+        "qualifying_outcomes": 52,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_29",
+        "scope": {
+          "scope_id": "scope_149"
+        },
+        "spend_usd": 404.24,
+        "qualifying_outcomes": 128,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "number_transfer_failure_rate",
+          "value": 8.51,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_151",
+        "element": "primary copy",
+        "reference": "Check all four devices before you start switching your household.",
+        "proposed_change": "Maintain the winning opening line addition (\"Check all four devices before you start switching your household.\") proven in ad_151 over the control ad_28.",
+        "reason": "Adding this specific opening line to the existing ad copy improved qualifying outcomes from 52 to 108 and reduced CPA from $9.15 to $4.40 while keeping the number transfer failure rate within acceptable limits (8.73%).",
+        "source_id": "ad_151"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_317",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the AT&T control in Dallas–Fort Worth. The caption opens with “Bring four eligible phones and see whether your household qualifies for the advertised AT&T unlimited…” The button reads “Shop Now”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The AT&T control ran on Instagram feed in Dallas–Fort Worth on 2026-02-27."
+        ],
+        "finding": "arm_01 (ad_28; spend $476, 52 outcomes, CPA $9.15, number_transfer_failure_rate 8.57% [passed]); arm_02 (ad_151; spend $476, 108 outcomes, CPA $4.40, number_transfer_failure_rate 8.73% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_317",
+        "detail": "Budget $145, objective cost_per_outcome, limit number_transfer_failure_rate <= 10.0%, as_of 2026-03-14."
+      },
+      {
+        "source_id": "scope_148",
+        "detail": "Eligible scope funded for ad_151 (cap $145.0)."
+      },
+      {
+        "source_id": "ab-test_317",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_151",
+        "detail": "Creative evidence for ad_151."
+      }
+    ],
+    "rationale": "We can claim that adding the specific opening line (\"Check all four devices before you start switching your household.\") to the primary copy successfully improved performance, doubling qualifying outcomes and lowering CPA to $4.40. We can repeat this winning creative edit in comparable multi-line household acquisition campaigns, such as scaling the variant approach to other regional audiences currently limited by ineligible test setups like ad_29 in Houston. All $145.00 of the allocated budget is deployed entirely to ad_151 in scope_148, which meets both cost and secondary limit criteria."
+  }
+}

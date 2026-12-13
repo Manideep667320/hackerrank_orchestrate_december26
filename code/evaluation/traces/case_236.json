@@ -1,0 +1,138 @@
+{
+  "case_id": "case_236",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-04",
+  "objective": "cost_per_outcome",
+  "budget_usd": 130.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 4
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_236",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "allocation_usd": 130
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_12",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 6.52,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_1179"
+        },
+        "spend_usd": 666.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.41,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.84,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_146",
+        "scope": {
+          "scope_id": "scope_1180"
+        },
+        "spend_usd": 753.52,
+        "qualifying_outcomes": 152,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.96,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "reference": "00:00-00:03",
+        "proposed_change": "Bring the high-performing middle/later elements or closer framing forward into the 00:00-00:03 opening window to capture attention earlier, leveraging the segment starting performance.",
+        "reason": "The video segment report shows video-segment_449 (00:00-00:03) initiates 12,736 starts with 114 cta_clicks, whereas later segments like video-segment_451 generate significantly higher engagement (244 cta_clicks from 6,772 starts), indicating an opportunity to optimize the opening hook.",
+        "source_id": "video-segment_449"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_236",
+        "detail": "Budget $130, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-06-04."
+      },
+      {
+        "source_id": "scope_1179",
+        "detail": "Eligible scope funded for ad_12 (cap $130.0)."
+      },
+      {
+        "source_id": "video-segment_451",
+        "detail": "Creative evidence for ad_13 (00:04–00:07)."
+      },
+      {
+        "source_id": "video-segment_449",
+        "detail": "Creative evidence for ad_13."
+      }
+    ],
+    "rationale": "Ad 12 is funded under the deterministic allocation for Seattle at scope_1179 with $130.00, fully utilizing the remaining budget and meeting the secondary limit of a 6.52% seven-day uninstall rate (well below the 10.0% threshold). Ad 13 is the existing version available to book in Seattle under the latest placement approval alongside ad_12, while ad_146 is excluded due to being in Boston (scope_1180). Based on the video segment report for ad_13, bringing elements from the higher-engaging later segments into the opening of a later test is recommended."
+  }
+}

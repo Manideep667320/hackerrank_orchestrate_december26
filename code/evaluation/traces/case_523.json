@@ -1,0 +1,146 @@
+{
+  "case_id": "case_523",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-17",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 4,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_523",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "allocation_usd": 70
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1439"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 270,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.19,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.97,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1440"
+        },
+        "spend_usd": 591.4,
+        "qualifying_outcomes": 210,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.82,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.79,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "primary copy",
+        "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+        "proposed_change": "Introduce a dedicated test brief to explicitly state PIN-code eligibility upfront in the primary copy (e.g., 'Check PIN-code eligibility before you shop') to reduce mismatched clicks.",
+        "reason": "Draft creative question asks if stating PIN-code eligibility reduces mismatched clicks, addressing the audience's intent to check the offer against their postcode.",
+        "source_id": "ad_85"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_85 with existing copy checking the offer and PIN code",
+          "B: variant ad incorporating explicit PIN-code eligibility framing in the copy"
+        ],
+        "varied": [
+          "primary copy text incorporating explicit PIN-code eligibility"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "region"
+        ],
+        "decision_rule": "Switch to variant B if it demonstrates a lower cost per paid delivered eligible app order while keeping the first-order delivery failure rate at or below 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_523",
+        "detail": "Budget $120, objective cost_per_outcome, limit first_order_delivery_failure_rate <= 10.0%, as_of 2026-11-17."
+      },
+      {
+        "source_id": "scope_1439",
+        "detail": "Eligible scope funded for ad_85 (cap $70.0)."
+      },
+      {
+        "source_id": "scope_1440",
+        "detail": "Eligible scope funded for ad_86 (cap $50.0)."
+      },
+      {
+        "source_id": "ad_85",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "The client has $120 remaining in the shared cap covering ad_85 ($70) and ad_86 ($50) to support first paid delivered eligible app orders, fully allocating the remaining budget with $0.0 unallocated. Both active variants meet the secondary limit of a first-order delivery failure rate under 10.0% (7.97% and 7.79% respectively). The draft creative test evaluating whether stating PIN-code eligibility reduces mismatched clicks is proposed for future testing once approved, holding audience and placement fixed."
+  }
+}

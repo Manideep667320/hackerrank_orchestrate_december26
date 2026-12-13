@@ -1,0 +1,142 @@
+{
+  "case_id": "case_101",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-24",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_101",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.17,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_1113"
+        },
+        "spend_usd": 709.17,
+        "qualifying_outcomes": 161,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_106",
+        "scope": {
+          "scope_id": "scope_1114"
+        },
+        "spend_usd": 842.17,
+        "qualifying_outcomes": 203,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.15,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.47,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "element": "primary image",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "proposed_change": "Put media/chagee/tiramisu-teas-1-1714832280077078-02.jpg into the active placement today.",
+        "reason": "ad_101 is funded by the fixed allocation of $135.0 and meets the secondary limit with a slightly lower paid pickup cancellation rate (5.17%) compared to ad_102 (5.88%), while achieving the same cost per outcome ($4.4).",
+        "source_id": "ad_101"
+      },
+      {
+        "ad_variant_id": null,
+        "element": "visual element for refresh",
+        "reference": "media/chagee/tiramisu-teas-1-1714832280077078-02.jpg",
+        "proposed_change": "Carry over the dual-cup side-by-side presentation highlighting the specific flavor breakdown ('earthy, creamy, smooth' vs 'layered, creamy, indulgent') into the creative refresh.",
+        "reason": "This visual layout clearly communicates the featured tiramisu drink options (Da Hong Pao oolong or matcha) corresponding to the LA store ops pickup availability note.",
+        "source_id": "ad_101"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_101",
+        "detail": "Budget $135, objective cost_per_outcome, limit paid_pickup_cancellation_rate <= 8.0%, as_of 2026-07-24."
+      },
+      {
+        "source_id": "scope_1113",
+        "detail": "Eligible scope funded for ad_101 (cap $135.0)."
+      },
+      {
+        "source_id": "ad_101",
+        "detail": "Creative evidence for ad_101."
+      }
+    ],
+    "rationale": "Ad_101 is fully funded with $135.0 for the Los Angeles placement because it meets the secondary limit of paid_pickup_cancellation_rate <= 8.0% with 5.17% (outperforming ad_102's 5.88% cancellation rate while sharing the exact same $4.4 cost per outcome). Ad_106 is excluded due to being ineligible (Orange County region). Image media/chagee/tiramisu-teas-1-1714832280077078-02.jpg is selected for today's placement, carrying over its dual-cup presentation into future creative refreshes."
+  }
+}

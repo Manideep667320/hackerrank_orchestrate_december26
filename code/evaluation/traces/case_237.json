@@ -1,0 +1,138 @@
+{
+  "case_id": "case_237",
+  "campaign_id": "campaign_04",
+  "as_of": "2026-12-11",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 7
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_237",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "allocation_usd": 135
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_18",
+        "scope": {
+          "scope_id": "scope_1182"
+        },
+        "spend_usd": 612.72,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.88,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_21",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 5.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_23",
+        "scope": {
+          "scope_id": "scope_1181"
+        },
+        "spend_usd": 554.64,
+        "qualifying_outcomes": 108,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "rejected_eligible_area_claim_rate",
+          "value": 4.55,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_21",
+        "element": "video opening",
+        "reference": "0:00 (A postal worker in a purple Cadbury Secret Santa booth opens a purple blind)",
+        "proposed_change": "Retain the visual of the postal worker opening the purple blind at 0:00 as verified by the signed production note and visual summary, ensuring the placement functions seamlessly without sound.",
+        "reason": "Ad 21 is fully eligible for the London placement, meets the secondary limit for rejected claims (5.0% <= 8.0%), and its visual action effectively communicates the Secret Santa mechanic without relying on audio.",
+        "source_id": "ad_21"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_237",
+        "detail": "Budget $135, objective cost_per_outcome, limit rejected_eligible_area_claim_rate <= 8.0%, as_of 2026-12-11."
+      },
+      {
+        "source_id": "scope_1181",
+        "detail": "Eligible scope funded for ad_21 (cap $135.0)."
+      },
+      {
+        "source_id": "video-segment_477",
+        "detail": "Creative evidence for ad_23 (00:04–00:10)."
+      },
+      {
+        "source_id": "ad_21",
+        "detail": "Creative evidence for ad_21."
+      }
+    ],
+    "rationale": "Ad 21 is funded and booked for the Greater London placement under scope_1181 with the allocated $135.0 budget, meeting the secondary limit with a 5.0% rejected eligible area claim rate. Ad 23 is excluded due to using the alternative shushing Santa creative asset, whereas ad_21 features the correct postal worker visual that works without sound. Ad 18 is excluded because it is targeted to the West Midlands rather than Greater London. Unallocated budget is 0.0 USD, and creative recommendations confirm the correct on-screen wording and visual opening for the bookable ad_21 version."
+  }
+}

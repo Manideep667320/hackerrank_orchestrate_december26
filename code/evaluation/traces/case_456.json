@@ -1,0 +1,182 @@
+{
+  "case_id": "case_456",
+  "campaign_id": "campaign_09",
+  "as_of": "2026-03-26",
+  "objective": "cost_per_outcome",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 6
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_456",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_194",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.46,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_195",
+        "scope": {
+          "scope_id": "scope_1303"
+        },
+        "spend_usd": 775.44,
+        "qualifying_outcomes": 189,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.1,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 6.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_45",
+        "scope": {
+          "scope_id": "scope_1304"
+        },
+        "spend_usd": 753.76,
+        "qualifying_outcomes": 144,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_fold8_return_rate",
+          "value": 7.77,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_195",
+        "element": "video segment duration and focus",
+        "reference": "00:01.7–00:03.7",
+        "proposed_change": "Renew and roll out ad_195 as the primary live creative, utilizing the observed lift from its high-performing engagement segments.",
+        "reason": "ad_195 achieved a superior CPA of $4.10 and a lower eligible return rate of 6.56% compared to ad_194, while video segment 00:01.7–00:03.7 drove strong secondary interactions.",
+        "source_id": "video-segment_529"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_456",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_194; spend $775, 165 outcomes, CPA $4.70, eligible_fold8_return_rate 7.46% [passed]); arm_02 (ad_195; spend $775, 189 outcomes, CPA $4.10, eligible_fold8_return_rate 6.56% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_195 with current video segment sequence and standard product focus",
+          "Variant: ad_195 with an isolated adjustment focusing specifically on the high-engaging Quick Share demonstration window"
+        ],
+        "varied": [
+          "video segment pacing around the Quick Share demo"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination",
+          "currently approved cue"
+        ],
+        "decision_rule": "Select the variant that achieves a lower cost per outcome while keeping the eligible_fold8_return_rate <= 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_456",
+        "detail": "Budget $160, objective cost_per_outcome, limit eligible_fold8_return_rate <= 10.0%, as_of 2026-03-26."
+      },
+      {
+        "source_id": "scope_1303",
+        "detail": "Eligible scope funded for ad_195 (cap $160.0)."
+      },
+      {
+        "source_id": "ab-test_456",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "video-segment_526",
+        "detail": "Creative evidence for ad_194 (00:09–00:10)."
+      },
+      {
+        "source_id": "video-segment_529",
+        "detail": "Creative evidence for ad_195."
+      }
+    ],
+    "rationale": "Ad_195 is funded and authorized for rollout today because it successfully delivered a lower CPA ($4.10) and an eligible return rate of 6.56%, meeting all secondary limits. Ad_194 was excluded due to its higher CPA ($4.70) and higher return rate (7.46%), while ad_45 was excluded due to ineligible regional targeting in Texas. With $0.0 unallocated budget remaining from the fixed $160 allocation, the proposed A/B test is structured to isolate specific video segment pacing in a future test cycle without exceeding current budget constraints."
+  }
+}

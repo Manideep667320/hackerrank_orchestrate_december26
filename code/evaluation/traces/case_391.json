@@ -1,0 +1,177 @@
+{
+  "case_id": "case_391",
+  "campaign_id": "campaign_18",
+  "as_of": "2026-07-03",
+  "objective": "cost_per_outcome",
+  "budget_usd": 160.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 6
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_391",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "allocation_usd": 160
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 262,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.53,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.41,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_221",
+        "scope": {
+          "scope_id": "scope_1275"
+        },
+        "spend_usd": 664.08,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.84,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_83",
+        "scope": {
+          "scope_id": "scope_1276"
+        },
+        "spend_usd": 733.6,
+        "qualifying_outcomes": 200,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.67,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "substitution_rate",
+          "value": 7.75,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_220",
+        "element": "video segment",
+        "reference": "00:06.7–00:08.9",
+        "proposed_change": "Maintain the current fiber-staples creative structure featuring the man drinking green juice, which outperformed the household-feeding variant.",
+        "reason": "Ad_220 achieved a lower cost per outcome ($2.53 vs $2.84) while meeting the substitution rate limit of <= 10.0%.",
+        "source_id": "video-segment_619"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_391",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "The planned comparison changed the presentation. Use the ad catalog and the delivery playback window to verify the treatment."
+        ],
+        "held_fixed": [
+          "Same eligible randomized audience, placement, delivery dates and qualifying cohort. Offer and destination held fixed."
+        ],
+        "finding": "arm_01 (ad_221; spend $664, 234 outcomes, CPA $2.84, substitution_rate 6.38% [passed]); arm_02 (ad_220; spend $664, 262 outcomes, CPA $2.53, substitution_rate 7.41% [passed])."
+      },
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Control: ad_220 with existing fiber-staples visual focus and 'Shop Now' CTA",
+          "Variant: ad_220 with an isolated CTA or thumbnail variation while keeping the core video asset fixed"
+        ],
+        "varied": [
+          "secondary call-to-action micro-copy or end-card visual element"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "destination"
+        ],
+        "decision_rule": "Select the variant that yields a lower cost per outcome while maintaining substitution_rate <= 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_391",
+        "detail": "Budget $160, objective cost_per_outcome, limit substitution_rate <= 10.0%, as_of 2026-07-03."
+      },
+      {
+        "source_id": "scope_1275",
+        "detail": "Eligible scope funded for ad_220 (cap $160.0)."
+      },
+      {
+        "source_id": "ab-test_391",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "video-segment_619",
+        "detail": "Creative evidence for ad_220 (00:06–00:08)."
+      }
+    ],
+    "rationale": "Ad_220 is funded for rollout today with $160.00 because it successfully completed the pilot and delivered a lower cost per outcome ($2.53) compared to ad_221 ($2.84), while remaining safely within the substitution rate limit of 7.41% (<= 10.0%). Ad_83 was excluded as it targets the Chicago region rather than Atlanta. Unallocated budget is $0.00, and the proposed A/B test can be executed as a follow-up once additional funds are allocated."
+  }
+}

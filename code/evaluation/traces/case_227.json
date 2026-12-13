@@ -1,0 +1,98 @@
+{
+  "case_id": "case_227",
+  "campaign_id": "campaign_26",
+  "as_of": "2026-06-17",
+  "objective": "net_value",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 2,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 3,
+    "pending_outcome_reports": 2,
+    "secondary_reports": 2,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_227",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "allocation_usd": 77
+      }
+    ],
+    "unallocated_budget_usd": 78.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_123",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "spend_usd": 94.21,
+        "qualifying_outcomes": null,
+        "primary": {
+          "name": "net_value",
+          "value": null,
+          "unit": "USD",
+          "status": "pending"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_124",
+        "scope": {
+          "scope_id": "scope_435"
+        },
+        "spend_usd": 94.21,
+        "qualifying_outcomes": 12,
+        "primary": {
+          "name": "net_value",
+          "value": 409.79,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "coastal_collection_return_rate",
+          "value": 5.83,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_227",
+        "detail": "Budget $155, objective net_value, limit coastal_collection_return_rate <= 8.0%, as_of 2026-06-17."
+      },
+      {
+        "source_id": "scope_435",
+        "detail": "Eligible scope funded for ad_124 (cap $77.0)."
+      }
+    ],
+    "rationale": "We commit the remaining $78.00 of the unallocated budget to ad_124 because it is proven, having already generated 12 confirmed outcomes (meeting the threshold of at least 10 confirmed outcomes) and a net value of $409.79 with a return rate of 5.83%, which satisfies the secondary limit of <= 8.0%. Option ad_123 is excluded from receiving additional funding today because its outcomes and net value are pending (None) and it has not yet met the confirmed 10-outcome requirement. With a total budget of $155.0 ($77.0 already allocated to ad_124 and $78.0 unallocated), committing the rest to ad_124 fully maximizes our net value objective before the booking deadline."
+  }
+}

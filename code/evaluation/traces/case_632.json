@@ -1,0 +1,154 @@
+{
+  "case_id": "case_632",
+  "campaign_id": "campaign_17",
+  "as_of": "2026-04-25",
+  "objective": "cost_per_outcome",
+  "budget_usd": 155.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 2,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_632",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "allocation_usd": 155
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 104,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_75",
+        "scope": {
+          "scope_id": "scope_194"
+        },
+        "spend_usd": 461.32,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 9.61,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 16.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_76",
+        "scope": {
+          "scope_id": "scope_195"
+        },
+        "spend_usd": 392.16,
+        "qualifying_outcomes": 124,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.16,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "dealer_no_show_rate",
+          "value": 17.19,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 18.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_168",
+        "element": "primary copy",
+        "reference": "Ask a participating dealer to book a Kangoo E-Tech electric test drive.\nCould the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book a test drive.",
+        "proposed_change": "Claim the single creative edit tested in ab-test_632 (adding the opening line: \"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\") to improve attended eligible Kangoo E-Tech test drives.",
+        "reason": "The A/B test ab-test_632 proved that adding this opening line to the existing ad copy (Arm B / ad_168) successfully improved performance compared to the control (ad_75), yielding 104 outcomes at a lower CPA of $4.44 versus $9.61 while maintaining a dealer no-show rate of 17.14% (meeting the <= 18.0% limit).",
+        "source_id": "ad_168"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "analyzed",
+        "comparison_id": "ab-test_632",
+        "arms": [
+          "arm_01",
+          "arm_02"
+        ],
+        "varied": [
+          "This is the Renault control in Greater London. The caption opens with “Could the Kangoo E-Tech electric work for your next route? Get a closer look at the van before you book…” The button reads “Learn More”. Arm B contains the change. Added an opening line to the existing ad copy."
+        ],
+        "held_fixed": [
+          "Both arms shared audience eligibility, platform and placement, delivery dates, media asset, offer, original body copy, CTA label, and total arm spend. The Renault control ran on Instagram feed in Greater London on 2025-08-01."
+        ],
+        "finding": "arm_01 (ad_75; spend $461, 48 outcomes, CPA $9.61, dealer_no_show_rate 16.67% [passed]); arm_02 (ad_168; spend $461, 104 outcomes, CPA $4.44, dealer_no_show_rate 17.14% [passed])."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_632",
+        "detail": "Budget $155, objective cost_per_outcome, limit dealer_no_show_rate <= 18.0%, as_of 2026-04-25."
+      },
+      {
+        "source_id": "scope_194",
+        "detail": "Eligible scope funded for ad_168 (cap $155.0)."
+      },
+      {
+        "source_id": "ab-test_632",
+        "detail": "Completed comparison (arm_01, arm_02)."
+      },
+      {
+        "source_id": "ad_168",
+        "detail": "Creative evidence for ad_168."
+      }
+    ],
+    "rationale": "The account team can claim the positive performance impact of adding the opening line \"Ask a participating dealer to book a Kangoo E-Tech electric test drive.\" to the existing ad copy, as demonstrated in completed A/B test ab-test_632. This change, represented by ad_168 at scope_194, achieved 104 outcomes at a cost-per-outcome of $4.44 and a dealer no-show rate of 17.14%, satisfying the secondary limit of <= 18.0%. Alternative placement ad_76 at scope_195 was excluded due to ineligibility in the current region, and the full budget of $155.0 was deterministically allocated to ad_168 with zero unallocated funds remaining."
+  }
+}

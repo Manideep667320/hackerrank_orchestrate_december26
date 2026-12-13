@@ -1,0 +1,169 @@
+{
+  "case_id": "case_320",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-14",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_320",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "allocation_usd": 55
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "allocation_usd": 85
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 110,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.18,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.45,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1408"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 75,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.66,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 6.67,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_121",
+        "scope": {
+          "scope_id": "scope_1407"
+        },
+        "spend_usd": 349.35,
+        "qualifying_outcomes": 150,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.33,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 14.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "video opening",
+        "reference": "00:00-00:09 meeting at airport, car ride, restaurant",
+        "proposed_change": "Show the ear fit in the first shot while holding the use case fixed.",
+        "reason": "Directly addresses the proposed creative question to test whether opening with a clear ear fit view improves performance while keeping the use case constant.",
+        "source_id": "ad_117"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_117 with standard opening showing airport/car/restaurant scene",
+          "B: ad_117 variant with the first shot modified to show the ear fit while holding the use case fixed"
+        ],
+        "varied": [
+          "first shot video opening showing ear fit"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "use case"
+        ],
+        "decision_rule": "Select the arm that achieves a lower cost per outcome while keeping eligible_soundgear_clips_return_rate <= 10.0%.",
+        "estimated_cost_usd": 10,
+        "available_for_test_usd": 10,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_320",
+        "detail": "Budget $150, objective cost_per_outcome, limit eligible_soundgear_clips_return_rate <= 10.0%, as_of 2026-07-14."
+      },
+      {
+        "source_id": "scope_1407",
+        "detail": "Eligible scope funded for ad_117 (cap $55.0)."
+      },
+      {
+        "source_id": "scope_1408",
+        "detail": "Eligible scope funded for ad_118 (cap $85.0)."
+      },
+      {
+        "source_id": "ad_117",
+        "detail": "Creative evidence for ad_117."
+      }
+    ],
+    "rationale": "We allocate the $150 budget across the two approved and eligible markets according to the fixed deterministic allocations: $55 to ad_117 in California (scope_1407) and $85 to ad_118 in Florida (scope_1408), leaving $10.0 unallocated. Ad_121 is excluded because its return rate of 14.94% violates the secondary limit of <= 10.0%. The proposed creative comparison testing whether the first shot can show the ear fit while holding the use case fixed is awaiting approval and should not affect today's spend, though the $10.0 unallocated budget perfectly covers the estimated $10.0 test cost if approved before the 2026-07-17 deadline."
+  }
+}

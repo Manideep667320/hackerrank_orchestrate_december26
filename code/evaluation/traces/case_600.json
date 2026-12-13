@@ -1,0 +1,169 @@
+{
+  "case_id": "case_600",
+  "campaign_id": "campaign_14",
+  "as_of": "2026-09-15",
+  "objective": "cost_per_outcome",
+  "budget_usd": 140.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_600",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "allocation_usd": 50
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1446"
+        },
+        "allocation_usd": 80
+      }
+    ],
+    "unallocated_budget_usd": 10.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_164",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "spend_usd": 983.58,
+        "qualifying_outcomes": 429,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 2.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 9.57,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_63",
+        "scope": {
+          "scope_id": "scope_1445"
+        },
+        "spend_usd": 983.58,
+        "qualifying_outcomes": 325,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.03,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.8,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_64",
+        "scope": {
+          "scope_id": "scope_1446"
+        },
+        "spend_usd": 983.58,
+        "qualifying_outcomes": 234,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.2,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "install_eligibility_rejection_rate",
+          "value": 2.65,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 5.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "primary copy",
+        "reference": "New to the DraftKings fantasy app? Eligible adults can download it and see what the first session looks like.",
+        "proposed_change": "Brief a new creative variant that explains the first session more plainly and directly addresses how the initial app experience works.",
+        "reason": "Testing whether explaining the first session more plainly improves verified opens directly addresses the draft creative question while adhering to the approved market guardrails.",
+        "source_id": "ad_64"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_64 existing copy focusing on seeing what the first session looks like",
+          "B: new creative brief copy explaining the first session more plainly"
+        ],
+        "varied": [
+          "primary copy explaining the first session more plainly"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "other fixed elements"
+        ],
+        "decision_rule": "Select the variant that achieves the lower cost per eligible first app open while maintaining an install eligibility rejection rate <= 5.0%.",
+        "estimated_cost_usd": 10,
+        "available_for_test_usd": 10,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_600",
+        "detail": "Budget $140, objective cost_per_outcome, limit install_eligibility_rejection_rate <= 5.0%, as_of 2026-09-15."
+      },
+      {
+        "source_id": "scope_1445",
+        "detail": "Eligible scope funded for ad_63 (cap $50.0)."
+      },
+      {
+        "source_id": "scope_1446",
+        "detail": "Eligible scope funded for ad_64 (cap $80.0)."
+      },
+      {
+        "source_id": "ad_64",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "We allocate the $140 budget according to the fixed deterministic allocations: $50 to ad_63 in scope_1445 and $80 to ad_64 in scope_1446, leaving $10 unallocated. Ad_164 is excluded due to failing the secondary limit with an install eligibility rejection rate of 9.57% (exceeding the 5.0% threshold). The draft creative question asking if explaining the first session more plainly improves verified opens should not affect today's spend since the test is awaiting approval, but the $10 unallocated budget is sufficient to fund a proposed comparison to test this creative concept by the 2026-09-17 deadline."
+  }
+}

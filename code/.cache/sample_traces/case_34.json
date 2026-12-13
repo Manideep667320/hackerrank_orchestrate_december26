@@ -1,0 +1,104 @@
+{
+  "case_id": "case_34",
+  "campaign_id": "campaign_03",
+  "as_of": "2026-06-15",
+  "objective": "cost_per_outcome",
+  "budget_usd": 0.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 1,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 2,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 1,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 4
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_34",
+    "allocations_json": [],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "scope": {
+          "scope_id": "scope_125"
+        },
+        "spend_usd": 54.0,
+        "qualifying_outcomes": 9,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "seven_day_uninstall_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_13",
+        "element": "video opening",
+        "reference": "00:00-00:03 (video-segment_443) vs 00:04-00:07.8 (video-segment_473)",
+        "proposed_change": "Lead the video with the later coffee close-up and UI pickup-time selector or streamline the opening seconds to lift early CTA engagement.",
+        "reason": "The start of the current opening (video-segment_443: 980 playbacks to 598 ends, 7 CTA clicks) yields roughly 0.71 CTA clicks per 100 playbacks, whereas the later coffee close-up segment (video-segment_473: 549 playbacks to 301 ends, 29 CTA clicks) yields approximately 5.28 CTA clicks per 100 playbacks.",
+        "source_id": "video-segment_443"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: Original ad_13 opening featuring the woman holding an iced drink at 00:00-00:03",
+          "B: Variant leading with the coffee close-up and pickup-time selector from 00:04-00:07.8"
+        ],
+        "varied": [
+          "video opening segment"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "other fixed elements"
+        ],
+        "decision_rule": "Select the opening with higher fulfilled first paid orders from new customers who installed after clicking the ad, provided the seven-day uninstall rate remains at or below 10.0%.",
+        "estimated_cost_usd": 0,
+        "available_for_test_usd": 0,
+        "fits_budget": true,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_34",
+        "detail": "Budget $0, objective cost_per_outcome, limit seven_day_uninstall_rate <= 10.0%, as_of 2026-06-15."
+      },
+      {
+        "source_id": "video-segment_473",
+        "detail": "Creative evidence for ad_13 (00:04–00:07)."
+      },
+      {
+        "source_id": "video-segment_443",
+        "detail": "Creative evidence for ad_13."
+      }
+    ],
+    "rationale": "Seattle has already assigned the Starbucks spend with zero unallocated budget, so ad_13 runs as the sole eligible placement under the 10.0% uninstall rate ceiling. Comparing the start of the opening (video-segment_443, generating 7 CTA clicks from 980 starts) to the later pickup-time selector segment (video-segment_473, generating 29 CTA clicks from 549 starts) reveals a significant efficiency gap in CTA clicks per 100 playbacks. We recommend a future test editing the video opening to front-load the high-performing visual and evaluating success based on fulfilled first paid orders from new customers who installed after clicking."
+  }
+}

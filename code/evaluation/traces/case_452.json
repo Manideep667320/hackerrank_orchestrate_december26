@@ -1,0 +1,134 @@
+{
+  "case_id": "case_452",
+  "campaign_id": "campaign_16",
+  "as_of": "2026-05-21",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 3,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_452",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "scope": {
+          "scope_id": "scope_1296"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_72",
+        "scope": {
+          "scope_id": "scope_1297"
+        },
+        "spend_usd": 488.52,
+        "qualifying_outcomes": 96,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.09,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 8.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_73",
+        "scope": {
+          "scope_id": "scope_1298"
+        },
+        "spend_usd": 565.98,
+        "qualifying_outcomes": 132,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.29,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "invalid_campaign_code_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_71",
+        "element": "primary copy and visual storefront",
+        "reference": "ad_71: copy=\"In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.\", visual_summary=\"An Amul ice cream parlour store front featuring blue branding...\"",
+        "proposed_change": "Ensure the correct Parbhani participating parlour wording and storefront creative are featured prominently to align with placement approval requirements and test whether showing the correct parlour name first reduces location errors.",
+        "reason": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative, and showing the correct parlour name first directly addresses location errors.",
+        "source_id": "ad_71"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_452",
+        "detail": "Budget $150, objective cost_per_outcome, limit invalid_campaign_code_rate <= 10.0%, as_of 2026-05-21."
+      },
+      {
+        "source_id": "scope_1296",
+        "detail": "Eligible scope funded for ad_71 (cap $150.0)."
+      },
+      {
+        "source_id": "ad_71",
+        "detail": "Creative evidence for ad_71."
+      }
+    ],
+    "rationale": "Ad 71 is funded under scope 1296 with an allocation of $150.00 since it meets the secondary limit for invalid campaign code rate (7.69% <= 10.0%) and is eligible under the placement review. Ad 72 is excluded because the budget is fully exhausted at $150.00 with $0.00 unallocated, and ad 73 is excluded as it is marked ineligible. Creative recommendations are provided to ensure compliance with the requirement that shipped creative uses Parbhani participating parlour wording and storefront creative to reduce location errors."
+  }
+}

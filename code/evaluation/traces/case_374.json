@@ -1,0 +1,156 @@
+{
+  "case_id": "case_374",
+  "campaign_id": "campaign_07",
+  "as_of": "2026-05-13",
+  "objective": "cost_per_outcome",
+  "budget_usd": 207.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 6,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_374",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "allocation_usd": 88
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "allocation_usd": 82
+      }
+    ],
+    "unallocated_budget_usd": 37.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_33",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 20,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.38,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_305"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 27,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.7,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 12.73,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": false
+        }
+      },
+      {
+        "ad_variant_id": "ad_34",
+        "scope": {
+          "scope_id": "scope_306"
+        },
+        "spend_usd": 100.0,
+        "qualifying_outcomes": 14,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 7.14,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_case_return_rate",
+          "value": 6.82,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "Arm A: Leading with phone model compatibility check before color selection",
+          "Arm B: Leading directly with color selection without prior compatibility check"
+        ],
+        "varied": [
+          "sequence of user interaction: compatibility check first vs color selection first"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "other fixed elements"
+        ],
+        "decision_rule": "Switch to leading with compatibility if cost per outcome is lower and eligible case return rate remains at or below the secondary limit of 10.0%.",
+        "estimated_cost_usd": 56,
+        "available_for_test_usd": 37,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_374",
+        "detail": "Budget $207, objective cost_per_outcome, limit eligible_case_return_rate <= 10.0%, as_of 2026-05-13."
+      },
+      {
+        "source_id": "scope_305",
+        "detail": "Eligible scope funded for ad_33 (cap $88.0)."
+      },
+      {
+        "source_id": "scope_306",
+        "detail": "Eligible scope funded for ad_34 (cap $82.0)."
+      }
+    ],
+    "rationale": "Rollout placements in Mumbai (ad_33 @ scope_305 for $88) and Delhi NCR (ad_34 @ scope_306 for $82) are fully funded up to their applicable caps using mature evidence that meets the secondary limit of eligible case return rate <= 10.0%. Alternative ad_34 at scope_305 is excluded because its eligible case return rate of 12.73% violates the secondary limit. The unallocated budget of $37.0 is insufficient to fund the proposed test slot in Mumbai, which requires at least $56.0 ($20 per arm minimum plus a $16 one-time setup fee), meaning the test does not fit within the remaining budget."
+  }
+}

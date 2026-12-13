@@ -1,0 +1,159 @@
+{
+  "case_id": "case_359",
+  "campaign_id": "campaign_25",
+  "as_of": "2026-07-18",
+  "objective": "cost_per_outcome",
+  "budget_usd": 150.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_359",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1255"
+        },
+        "allocation_usd": 150
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "scope": {
+          "scope_id": "scope_1255"
+        },
+        "spend_usd": 779.13,
+        "qualifying_outcomes": 165,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.72,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 8.33,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1255"
+        },
+        "spend_usd": 779.13,
+        "qualifying_outcomes": 121,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.44,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.14,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_118",
+        "scope": {
+          "scope_id": "scope_1256"
+        },
+        "spend_usd": 917.62,
+        "qualifying_outcomes": 275,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 3.34,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "eligible_soundgear_clips_return_rate",
+          "value": 7.61,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_117",
+        "element": "primary copy",
+        "reference": "Anker soundcore ad_119 copy: \"Open-ear and on-trend. AeroClip 2 pairs the clearest calls with a look for every outfit.\"",
+        "proposed_change": "Incorporate fashion and styling-focused wording similar to the peer creative, emphasizing how open-ear clips pair with everyday outfits.",
+        "reason": "Peer ad_119 successfully highlights aesthetic and outfit pairing (\"look for every outfit\"), which can inspire a stronger engagement angle for JBL Soundgear Clips.",
+        "source_id": "ad_119"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_117 with current fit-focused copy and visual delivery",
+          "B: ad_117 variant incorporating lifestyle and fashion-forward messaging inspired by peer ad_119"
+        ],
+        "varied": [
+          "primary copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "region",
+          "budget"
+        ],
+        "decision_rule": "Select the variant that achieves a lower cost per outcome while keeping eligible Soundgear Clips return rates at or below the 10.0% secondary limit.",
+        "estimated_cost_usd": 150,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_359",
+        "detail": "Budget $150, objective cost_per_outcome, limit eligible_soundgear_clips_return_rate <= 10.0%, as_of 2026-07-18."
+      },
+      {
+        "source_id": "scope_1255",
+        "detail": "Eligible scope funded for ad_117 (cap $150.0)."
+      },
+      {
+        "source_id": "ad_119",
+        "detail": "Creative evidence for ad_117."
+      }
+    ],
+    "rationale": "We allocated the $150.00 budget to ad_117 @ scope_1255 as it meets the secondary return rate limit (8.33% <= 10.0%) and delivers a confirmed cost per outcome of $4.72. Ad_118 at scope_1255 was excluded due to a higher cost per outcome ($6.44), and ad_118 at scope_1256 is ineligible for this California-focused review. Based on peer ad_119 (Anker soundcore), we can adopt an outfit-pairing engagement target for future creative tests while continuing to fund retained Soundgear Clips orders efficiently."
+  }
+}

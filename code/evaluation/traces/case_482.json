@@ -1,0 +1,134 @@
+{
+  "case_id": "case_482",
+  "campaign_id": "campaign_22",
+  "as_of": "2026-07-22",
+  "objective": "cost_per_outcome",
+  "budget_usd": 135.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 8,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_482",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "allocation_usd": 67
+      }
+    ],
+    "unallocated_budget_usd": 68.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_101",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 540.0,
+        "qualifying_outcomes": 48,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 11.25,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.94,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_574"
+        },
+        "spend_usd": 454.72,
+        "qualifying_outcomes": 0,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": null,
+          "unit": "USD",
+          "status": "unavailable"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 5.56,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_102",
+        "scope": {
+          "scope_id": "scope_575"
+        },
+        "spend_usd": 227.36,
+        "qualifying_outcomes": 8,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 28.42,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "paid_pickup_cancellation_rate",
+          "value": 4.35,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 8.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": "ad_102",
+        "element": "visual layout and cup count",
+        "reference": "ad_102 @ scope_574 settled count of zero outcomes",
+        "proposed_change": "Recommend a follow-up creative test for ad_102 since the current cohort has a settled count of zero outcomes, maintaining the dual polaroid-style presentation against a light grey textured background but refining the featured drink imagery.",
+        "reason": "Account notes explicitly state to recommend a follow-up creative test for ad_102 only if the current cohort has a settled count of zero, which is confirmed with 0 outcomes in Los Angeles.",
+        "source_id": "ad_102"
+      }
+    ],
+    "comparisons_json": [],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_482",
+        "detail": "Budget $135, objective cost_per_outcome, limit paid_pickup_cancellation_rate <= 8.0%, as_of 2026-07-22."
+      },
+      {
+        "source_id": "scope_574",
+        "detail": "Eligible scope funded for ad_101 (cap $67.0)."
+      },
+      {
+        "source_id": "ad_102",
+        "detail": "Creative evidence for ad_102."
+      }
+    ],
+    "rationale": "Ad_101 is funded with $67.00 under scope_574 in Los Angeles, achieving 48 outcomes with a strong cost per outcome of $11.25 and a paid pickup cancellation rate of 5.94%, comfortably below the 8.0% secondary limit. Ad_102 at scope_574 is retained with unallocated budget support and recommended for a follow-up creative test since its current cohort has a settled count of zero outcomes. Ad_102 at scope_575 is excluded as ineligible for this specific regional allocation. The remaining $68.00 is kept as unallocated budget to support upcoming test iterations."
+  }
+}

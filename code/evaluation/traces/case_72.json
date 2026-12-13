@@ -1,0 +1,153 @@
+{
+  "case_id": "case_72",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-21",
+  "objective": "cost_per_outcome",
+  "budget_usd": 120.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 2,
+    "deliveries": 3,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 7,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 3,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_72",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "allocation_usd": 120
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 147,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 5.23,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.25,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1097"
+        },
+        "spend_usd": 768.74,
+        "qualifying_outcomes": 119,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 6.46,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 6.9,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      },
+      {
+        "ad_variant_id": "ad_86",
+        "scope": {
+          "scope_id": "scope_1098"
+        },
+        "spend_usd": 905.38,
+        "qualifying_outcomes": 217,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4.17,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 7.69,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "primary copy",
+        "reference": "Prices too good to scroll away 😎 Come back and shop your favourite items starting at just Rs.99. ✅COD ✅ Easy returns",
+        "proposed_change": "Incorporate a strong engagement hook inspired by Meesho's pricing appeal and reassurance messaging (e.g., highlighting low starting prices and clear benefit checkmarks like ✅COD and ✅Easy returns) for the next creative test.",
+        "reason": "Meesho's peer ad establishes an effective benchmark for driving engagement through clear, benefit-driven hooks and price accessibility.",
+        "source_id": "ad_88"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_85 standard apparel static ad featuring a model in a black polo",
+          "B: new creative variant featuring low starting price hooks and clear benefit checkmarks inspired by Meesho"
+        ],
+        "varied": [
+          "primary copy and visual engagement hook"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA"
+        ],
+        "decision_rule": "Switch to variant B if it achieves a lower cost per outcome while maintaining first_order_delivery_failure_rate <= 10.0%."
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_72",
+        "detail": "Budget $120, objective cost_per_outcome, limit first_order_delivery_failure_rate <= 10.0%, as_of 2026-11-21."
+      },
+      {
+        "source_id": "scope_1097",
+        "detail": "Eligible scope funded for ad_85 (cap $120.0)."
+      },
+      {
+        "source_id": "ad_88",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "A budget of $120.0 is fully allocated to ad_85 at scope_1097, which delivers a confirmed cost per outcome of $5.23 and a first-order delivery failure rate of 6.25% (well within the 10.0% secondary limit). Ad_86 at scope_1097 is excluded due to a higher cost per outcome ($6.46), while ad_86 at scope_1098 is ineligible for this specific Hyderabad scope review. Meesho can indeed be used as a reference to set an engagement target and inspire pricing/reassurance hooks for future creative testing."
+  }
+}

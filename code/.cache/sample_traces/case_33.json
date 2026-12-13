@@ -1,0 +1,112 @@
+{
+  "case_id": "case_33",
+  "campaign_id": "campaign_19",
+  "as_of": "2026-11-18",
+  "objective": "cost_per_outcome",
+  "budget_usd": 50.0,
+  "llm_enabled": true,
+  "retrieved": {
+    "scopes": 1,
+    "deliveries": 1,
+    "excluded_future_deliveries": 0,
+    "outcome_reports": 2,
+    "pending_outcome_reports": 0,
+    "secondary_reports": 1,
+    "pending_secondary_reports": 0,
+    "ab_test_rows": 0,
+    "video_segments": 0
+  },
+  "validation": {
+    "passed": true,
+    "critical_failures": [],
+    "warnings": []
+  },
+  "output": {
+    "case_id": "case_33",
+    "allocations_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_124"
+        },
+        "allocation_usd": 50
+      }
+    ],
+    "unallocated_budget_usd": 0.0,
+    "decision_metrics_json": [
+      {
+        "ad_variant_id": "ad_85",
+        "scope": {
+          "scope_id": "scope_124"
+        },
+        "spend_usd": 40.0,
+        "qualifying_outcomes": 10,
+        "primary": {
+          "name": "cost_per_outcome",
+          "value": 4,
+          "unit": "USD",
+          "status": "confirmed"
+        },
+        "secondary": {
+          "name": "first_order_delivery_failure_rate",
+          "value": 4.0,
+          "unit": "percent",
+          "status": "confirmed",
+          "operator": "<=",
+          "limit": 10.0,
+          "meets_limit": true
+        }
+      }
+    ],
+    "creative_recommendations_json": [
+      {
+        "ad_variant_id": null,
+        "element": "primary copy",
+        "reference": "Get up to 35% off on your first order! Also enjoy 🚚 Free Delivery 💸 Cash-on-delivery ↩️ Easy returns",
+        "proposed_change": "Incorporate a clear delivery-message test highlighting free delivery alongside the first-order offer, matching the approved delivery-message test framework.",
+        "reason": "Peer ad_91 from Meesho bundles free delivery with discount incentives, but its performance cannot set a fair benchmark because it operates under a different brand ecosystem and audience targeting structure. Therefore, an approved delivery-message test must be run alongside the client-funded booking to evaluate this angle safely.",
+        "source_id": "ad_91"
+      }
+    ],
+    "comparisons_json": [
+      {
+        "status": "proposed",
+        "comparison_id": null,
+        "arms": [
+          "A: ad_85 baseline copy ('New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.')",
+          "B: variant copy incorporating free delivery and bundled incentives"
+        ],
+        "varied": [
+          "delivery copy"
+        ],
+        "held_fixed": [
+          "audience",
+          "placement",
+          "offer",
+          "CTA",
+          "media/visual_summary"
+        ],
+        "decision_rule": "Select the arm that achieves the lowest cost per outcome while maintaining first_order_delivery_failure_rate <= 10.0%.",
+        "estimated_cost_usd": 50,
+        "available_for_test_usd": 0,
+        "fits_budget": false,
+        "fits_deadline": true
+      }
+    ],
+    "evidence_refs_json": [
+      {
+        "source_id": "case_33",
+        "detail": "Budget $50, objective cost_per_outcome, limit first_order_delivery_failure_rate <= 10.0%, as_of 2026-11-18."
+      },
+      {
+        "source_id": "scope_124",
+        "detail": "Eligible scope funded for ad_85 (cap $50.0)."
+      },
+      {
+        "source_id": "ad_91",
+        "detail": "Creative evidence for None."
+      }
+    ],
+    "rationale": "A total budget of $50.0 is fully allocated to ad_85 targeting eligible first-time app shoppers in Hyderabad, delivering a confirmed cost per outcome of $4.0 and a delivery failure rate of 4.0% which meets the secondary limit of <= 10.0%. Peer ad_91 from Meesho features a bundled free delivery incentive, but its performance metrics cannot set a fair benchmark due to differing brand contexts and baseline traffic. Consequently, a controlled delivery-message test is proposed alongside the client-funded booking to test the free delivery angle within the $50 budget limit by decision deadline 2026-11-21 with 0.0 unallocated budget remaining."
+  }
+}
